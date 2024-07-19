@@ -17,4 +17,5 @@ ml4w-hyprland
 ```
 
 You can find the sourcecode of the ML4W Hyprland Settings App in this repository:
-https://gitlab.com/stephan-raabe/ml4w-hyprland-settings
+
+https://github.com/mylinuxforwork/hyprland-settings
