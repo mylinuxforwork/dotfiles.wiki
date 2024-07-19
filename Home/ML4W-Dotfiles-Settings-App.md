@@ -9,7 +9,7 @@ You can create custom variations by copying a file from the ~/dotfiles/hypr/conf
 You can also edit the file custom.conf which is included at the bottom of the hyprland.conf and can hold you personal configurations.
 
 You can find the sourcecode of the ML4W Dotfiles Settings App in this repository:
-https://gitlab.com/stephan-raabe/ml4w-dotfiles-settings
+https://github.com/mylinuxforwork/dotfiles-settings
 
 You can also start the Dotfiles App from the terminal with 
 ```
