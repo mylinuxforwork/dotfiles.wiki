@@ -13,4 +13,4 @@ Here are the most important keybindings that you need to know to start with the 
 
 All keybindings for Hyprland with right mouse click on Apps in waybar or here: 
 
-- [Hyprland keybindings overview](https://gitlab.com/stephan-raabe/dotfiles/-/blob/main/hypr/conf/keybindings/default.conf?ref_type=heads)
+- [Hyprland keybindings overview](https://github.com/mylinuxforwork/dotfiles/blob/main/dotfiles/hypr/conf/keybindings/default.conf)
