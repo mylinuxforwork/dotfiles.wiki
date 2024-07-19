@@ -1,31 +1,31 @@
 #### [Home](home)
 
 ##### Installation
-  - [Installation](home/Installation)
-  - [Update](home/Update)
-  - [Uninstall](home/Uninstall)
-  - [Installation in a KVM Virtual Machine](home/Installation-in-a-KVM-virtual-machine)
-  - [Installation Hook](home/Installation-Hook)
+  - [Installation](wiki/Installation)
+  - [Update](wiki/Update)
+  - [Uninstall](wiki/Uninstall)
+  - [Installation in a KVM Virtual Machine](wiki/Installation-in-a-KVM-virtual-machine)
+  - [Installation Hook](wiki/Installation-Hook)
 
 ##### Usage and Configuration
-- [Launch Hyprland](home/Launch-Hyprland)
-- [Keybindings](home/Keybindings)
-- [Game mode](home/Game-mode)
-- [Wallpapers](home/Wallpapers)
+- [Launch Hyprland](wiki/Launch-Hyprland)
+- [Keybindings](wiki/Keybindings)
+- [Game mode](wiki/Game-mode)
+- [Wallpapers](wiki/Wallpapers)
 - [Waybar](home/Waybar)
-- [Screenlock, suspend and DPMS](home/Screenlock,-suspend-and-DPMS)
-- [Configuration Variations](home/Configuration-Variations)
-- [Change the default browser](home/Change-the-default-browser)
-- [Hyprland and NVIDIA](home/Hyprland-and-NVIDIA)
+- [Screenlock, suspend and DPMS](wiki/Screenlock,-suspend-and-DPMS)
+- [Configuration Variations](wiki/Configuration-Variations)
+- [Change the default browser](wiki/Change-the-default-browser)
+- [Hyprland and NVIDIA](wiki/Hyprland-and-NVIDIA)
 
 ##### ML4W Apps
-- [ML4W Welcome App](home/ML4W-Welcome-App)
-- [ML4W Sidebar](home/ML4W-Sidebar)
-- [ML4W Dotfiles Settings App](home/ML4W-Dotfiles-Settings-App)
-- [ML4W Hyprland Settings App](home/ML4W-Hyprland-Settings-App)
+- [ML4W Welcome App](wiki/ML4W-Welcome-App)
+- [ML4W Sidebar](wiki/ML4W-Sidebar)
+- [ML4W Dotfiles Settings App](wiki/ML4W-Dotfiles-Settings-App)
+- [ML4W Hyprland Settings App](wiki/ML4W-Hyprland-Settings-App)
 
 ##### Qtile
-- [Qtile](home/Qtile)
+- [Qtile](wiki/Qtile)
 
 ##### Troubleshooting
-- [Troubleshooting](home/Troubleshooting)
+- [Troubleshooting](wiki/Troubleshooting)
