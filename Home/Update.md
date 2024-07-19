@@ -1,0 +1,31 @@
+You can use the integrated update feature to update your dotfiles to the main or rolling release whenever you want.
+
+![Update](uploads/4e965383afb3025f3d4219ee9615d6fb/welcome-update-dotfiles.png)
+
+Start the ML4W Welcome App. You will see a notification when an update is available. You can start the update or re-installation of the ML4W Dotfiles at any time.
+
+You can force a clean re-installation of the dotfiles by removing the folder ~/dotfiles before starting the installation.
+
+> Please note that you can create a backup of your existing configuration with the backup feature of the install script. It's recommended to remove the folder ~/dotfiles only after creating a backup. 
+
+## Update with GIT
+
+Please follow the steps to update from earlier dotfiles versions to 2.8.3
+
+```
+# 1.) Remove existing downloaded dotfiles
+rm -rf ~/Downloads/dotfiles
+
+# 2.) Change into your Downloads folder
+cd ~/Downloads
+
+# 3.) Clone the dotfiles repository into the Downloads folder
+git clone --depth=1 https://gitlab.com/stephan-raabe/dotfiles.git
+
+# 4.) Change into the dotfiles folder
+cd dotfiles
+
+# 5.) Start the installation
+./install.sh
+
+```

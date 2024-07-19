@@ -1,0 +1,16 @@
+Here are the most important keybindings that you need to know to start with the ML4W Dotfiles and Hyprland:
+
+- <kbd>SUPER</kbd> + <kbd>RETURN</kbd>: Alacritty
+- <kbd>SUPER</kbd> + <kbd>CTRL</kbd> + <kbd>RETURN</kbd>: rofi application launcher
+- <kbd>SUPER</kbd> + <kbd>SHIFT</kbd> + <kbd>W</kbd>: Change wallpaper
+- <kbd>SUPER</kbd> + <kbd>PRINT</kbd>: Screenshot
+- <kbd>SUPER</kbd> + <kbd>CTRL</kbd> + <kbd>Q</kbd>: Logout screen
+- <kbd>SUPER</kbd> + <kbd>CTRL</kbd> + <kbd>S</kbd>: Settings script on Hyprland
+- <kbd>SUPER</kbd> + <kbd>SHIFT</kbd> + <kbd>B</kbd>: Reload waybar on Hyprland
+- <kbd>SUPER</kbd> + <kbd>T</kbd>: Toggle a window between floating and tiling mode
+- You can move a window with <SUPER> + Left Mouse Button
+- You can change window size with <SUPER> + Right Mouse Button
+
+All keybindings for Hyprland with right mouse click on Apps in waybar or here: 
+
+- [Hyprland keybindings overview](https://gitlab.com/stephan-raabe/dotfiles/-/blob/main/hypr/conf/keybindings/default.conf?ref_type=heads)

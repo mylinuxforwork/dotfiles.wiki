@@ -1,0 +1,7 @@
+You can use the integrated uninstallation function (ML4W Dotfiles Uninstaller App) to remove the ML4W Dotfiles from your system.
+
+Please select "Uninstall Dotfiles" from the ML4W Welcome App or execute ~/dotfiles/uninstall.sh
+
+The ML4W Dotfiles Uninstaller App will remove the dotfiles folder, related symbolic links and the desktop files of the ML4W Apps.
+
+The script will also try to restore old configurations back into .config if available and restored during the installation of the ML4W Dotfiles.
