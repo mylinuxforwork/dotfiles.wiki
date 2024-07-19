@@ -1,4 +1,4 @@
-#### [Home](ML4W-Dotfiles-for-Hyprland)
+#### [Home](Home)
 
 ##### Installation
   - [Installation](Installation)
