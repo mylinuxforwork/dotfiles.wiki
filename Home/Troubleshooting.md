@@ -1,5 +1,3 @@
-[TOC]
-
 ## Check that all key packages and commands are available
 
 The ML4W Welcome App includes a system diagnosis feature available in the menu with the three dots.
