@@ -10,47 +10,30 @@ If possible, please create a snapshot of your current system if snapper or Times
 
 ## Installation (Recommended)
 
-The easiest way is to use the setup.sh script. The script will download all files from GitLab and start the installation.
+The easiest way is to use the setup.sh script. The script will download all files from GitHub and start the installation.
 
 Just copy/enter the following command into your terminal.
 
 ```
-bash <(curl -s https://gitlab.com/stephan-raabe/dotfiles/-/raw/main/setup.sh)
+bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup.sh)
 ```
+
+The script will ask you to decide between the latest main release (tested) or the rolling release (including the latest commits).
 
 ## Installation with GIT
 
 Alternatively you can install with GIT (not recommended).
 
-You can install the dotfiles by cloning the latest main release:
+You can install the dotfiles by cloning the latest version (rolling release):
 
 ```
 # 1.) Change into your Downloads folder (create the folder if not available)
 cd ~/Downloads
 
 # 2.) Clone the dotfiles repository into the Downloads folder
-git clone --depth=1 https://gitlab.com/stephan-raabe/dotfiles.git
+git clone --depth=1 https://github.com/mylinuxforwork/dotfiles.git
 
 # 3.) Change into the dotfiles folder
-cd dotfiles
-
-# 4.) Start the installation
-./install.sh
-
-```
-
-## Installation with GIT (Rolling release)
-
-You can install the dotfiles by cloning the latest development version from the rolling release:
-
-```
-# 1.) Change into your Downloads folder (create the folder if not available)
-cd ~/Downloads
-
-# 2.) Clone the dotfiles repository into the Downloads folder
-git clone --depth=1 -b dev https://gitlab.com/stephan-raabe/dotfiles.git
-
-# 3.) Change into the new dotfiles folder
 cd dotfiles
 
 # 4.) Start the installation
