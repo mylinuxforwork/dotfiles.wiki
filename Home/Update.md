@@ -20,7 +20,7 @@ rm -rf ~/Downloads/dotfiles
 cd ~/Downloads
 
 # 3.) Clone the dotfiles repository into the Downloads folder
-git clone --depth=1 https://gitlab.com/stephan-raabe/dotfiles.git
+git clone --depth=1 https://github.com/mylinuxforwork/dotfiles.git
 
 # 4.) Change into the dotfiles folder
 cd dotfiles
