@@ -16,7 +16,7 @@ The package includes an installation script that will guide you through all step
 ## Latest features
 
 You can find the latest features in the CHANGELOG.
-https://gitlab.com/stephan-raabe/dotfiles/-/blob/main/CHANGELOG.md?ref_type=heads
+https://github.com/mylinuxforwork/dotfiles/blob/main/CHANGELOG.md
 
 ## Supported platforms
 
