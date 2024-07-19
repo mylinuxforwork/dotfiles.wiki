@@ -1,11 +1,11 @@
 #### [Home](home)
 
 ##### Installation
-  - [Installation](wiki/Installation)
-  - [Update](wiki/Update)
-  - [Uninstall](wiki/Uninstall)
-  - [Installation in a KVM Virtual Machine](wiki/Installation-in-a-KVM-virtual-machine)
-  - [Installation Hook](wiki/Installation-Hook)
+  - [Installation](Installation)
+  - [Update](Update)
+  - [Uninstall](Uninstall)
+  - [Installation in a KVM Virtual Machine](Installation-in-a-KVM-virtual-machine)
+  - [Installation Hook](Installation-Hook)
 
 ##### Usage and Configuration
 - [Launch Hyprland](wiki/Launch-Hyprland)
