@@ -12,4 +12,4 @@ Then execute the following command in a terminal:
 
 `xdg-settings set default-web-browser brave.desktop`
 
-To change the Waybar quicklink for the browser follow the instructions here https://gitlab.com/stephan-raabe/dotfiles/-/wikis/home/Waybar#define-your-quicklinks
+To change the Waybar quicklink for the browser follow the instructions here https://github.com/mylinuxforwork/dotfiles/wiki/Waybar#define-your-quicklinks
