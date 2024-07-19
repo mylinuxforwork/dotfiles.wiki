@@ -5,6 +5,6 @@ Users have reported that Hyprland with dotfiles could be installed successfully 
 
 Please select the following variation in the settings script (system/environment):
 
-https://gitlab.com/stephan-raabe/dotfiles/-/blob/main/hypr/conf/environments/nvidia.conf
+https://github.com/mylinuxforwork/dotfiles/blob/main/dotfiles/hypr/conf/environments/nvidia.conf
 
 Or set the included environment variables in hyprland.conf
