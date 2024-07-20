@@ -22,8 +22,6 @@ The script will ask you to decide between the latest main release (tested) or th
 
 ## Installation with GIT
 
-Alternatively you can install with GIT (not recommended).
-
 You can install the dotfiles by cloning the latest version (rolling release):
 
 ```
