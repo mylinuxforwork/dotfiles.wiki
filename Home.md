@@ -4,6 +4,8 @@ An advanced configuration of Hyprland for Arch Linux based distributions. This p
 
 The package includes an installation script that will guide you through all steps of the installation or update process.
 
+https://github.com/mylinuxforwork/dotfiles/wiki/Installation
+
 The ML4W Dotfiles can be installed with the installer from the latest official release or with the latest commits from the tolling release (main branch)
 
 YouTube Video: https://youtu.be/6vac4gef950
