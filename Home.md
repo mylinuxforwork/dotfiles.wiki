@@ -2,16 +2,11 @@ An advanced configuration of Hyprland for Arch Linux based distributions. This p
 
 ![image](uploads/964d54d46d1a602bb414311df48b1695/image.png)
 
-The ML4W Dotfiles are available as 
-
-- main release (Official release): [https://gitlab.com/stephan-raabe/dotfiles](https://gitlab.com/stephan-raabe/dotfiles)
-- rolling release (Development release): [https://gitlab.com/stephan-raabe/dotfiles/-/tree/dev](https://gitlab.com/stephan-raabe/dotfiles/-/tree/dev)
-
-YouTube Video: https://youtu.be/6vac4gef950
-
 The package includes an installation script that will guide you through all steps of the installation or update process.
 
-> PLEASE NOTE: Every Linux distribution and setup can be different. Therefore, I cannot guarantee that the installation will work everywhere. Installation on your own risk.
+The ML4W Dotfiles can be installed with the installer from the latest official release or with the latest commits from the tolling release (main branch)
+
+YouTube Video: https://youtu.be/6vac4gef950
 
 ## Latest features
 
@@ -56,3 +51,5 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 - GTK Theme Manager: nwg-look
 
 ![image](uploads/0bf121e38ac2788af3c1445d3f1401ab/image.png)
+
+> PLEASE NOTE: Every Linux distribution and setup can be different. Therefore, I cannot guarantee that the installation will work everywhere. Installation on your own risk.
