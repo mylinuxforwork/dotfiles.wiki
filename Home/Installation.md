@@ -18,8 +18,6 @@ Just copy/enter the following command into your terminal.
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup.sh)
 ```
 
-The script will ask you to decide between the latest main release (tested) or the rolling release (including the latest commits).
-
 ## Installation with GIT
 
 You can install the dotfiles by cloning the latest version (rolling release):
