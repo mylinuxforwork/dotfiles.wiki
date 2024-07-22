@@ -2,6 +2,8 @@
 
 Included is a pywal configuration that changes the color scheme based on a randomly selected wallpaper. With the key binding <kbd>SUPER</kbd> + <kbd>SHIFT</kbd> + <kbd>W</kbd> you can change the wallpaper stored in the folder ~/wallpaper/. 
 
+> Please make sure I don't have a space in the file name. Pywal will then not be able to generate the color scheme.
+
 <kbd>SUPER</kbd> + <kbd>CTRL</kbd> + <kbd>W</kbd> opens waypaper with thumbnails of installed wallpapers in ~/wallpaper/ for your individual selection. 
 
 ![image](uploads/9bd2b0f8abe330c4d49cd4866e112c65/image.png)
