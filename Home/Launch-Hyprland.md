@@ -1,26 +1,20 @@
+## Launch Hyprland with sddm
+
+The recommended way to launch the ML4W Dotfiles for Hyprland is with the Display Manager sddm.
+
+The Dotfiles installation script will offer to install the display manager SDDM (https://github.com/sddm/sddm) + a configuration for the SDDM theme sdd-sugar-candy (https://github.com/Kangie/sddm-sugar-candy).
+
+With the Hyprland settings script you can copy the current wallpaper into SDDM and use it as a background.
+
 ## Launch Hyprland from TTY
 
-The suggested method to start Hyprland is from tty with the command Hyprland because login managers (display managers) are not officially supported (https://wiki.hyprland.org/Getting-Started/Master-Tutorial/#launching-hyprland)
+You can also start Hyprland from the command line with
 
 ```
 # Start Hyprland
 Hyprland
 ```
 
-You can install a custom tty login issue (layout) with the dotfiles installer.
-
-I made good experiences with the Display Manager SDDM (https://github.com/sddm/sddm). Also gdm could work. 
-
-```
-yay -S sddm
-```
-
-## Launch Hyprland with a Display Manager
-
-The dotfiles installation script will offer to deactivate the installed display manager and to activate SDDM. 
-
-The dotfiles package also includes a configuration for the SDDM theme sdd-sugar-candy (https://github.com/Kangie/sddm-sugar-candy) and a configuration to run SDDM in X11 mode to get the best compatibility.
-
-With the Hyprland settings script you can copy the current wallpaper into SDDM and use it as a background.
+You can install a custom tty login issue (layout) with the Dotfiles installer or later with the ML4W Welcome App.
 
 Please check the troubleshooting section in case of issues.
