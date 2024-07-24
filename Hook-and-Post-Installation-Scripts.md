@@ -90,3 +90,9 @@ The script will check if kitty and wlogout is already installed and install them
 You can also uninstall packages if needed.
 
 Next time you run the ML4W installer the script will detect the existing post.sh and will offer to execute it at last step of the installation.
+
+## Helper Script
+
+The above used functions are shipped with the ML4W Dotfiles and are stored in ~/dotfiles-versions/library/scripts.sh
+
+> This file will be updated with every new version of the Dotfiles and will provide more helper functions in the future.
