@@ -5,7 +5,7 @@
   - [Update](Update)
   - [Uninstall](Uninstall)
   - [Installation in a KVM Virtual Machine](Installation-in-a-KVM-virtual-machine)
-  - [Installation Hook](Installation-Hook)
+  - [Hook and Post Installation Scripts](Installation-Hook-and-Post-Installation-Script)
 
 ##### Usage and Configuration
 - [Launch Hyprland](Launch-Hyprland)
