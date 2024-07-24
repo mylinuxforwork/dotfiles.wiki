@@ -2,6 +2,8 @@ An advanced configuration of Hyprland for Arch Linux based distributions. This p
 
 ![image](uploads/964d54d46d1a602bb414311df48b1695/image.png)
 
+> Please make sure that the latest version of the ML4W Dotfiles is installed on your system to make sure that the latest features are supported. Follow the installation and update instructions.
+
 The package includes an installation script that will guide you through all steps of the installation or update process.
 
 https://github.com/mylinuxforwork/dotfiles/wiki/Installation
