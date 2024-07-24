@@ -16,6 +16,7 @@
 - [Screenlock, suspend and DPMS](Screenlock,-suspend-and-DPMS)
 - [Configuration Variations](Configuration-Variations)
 - [Change the default browser](Change-the-default-browser)
+- [Change the default terminal](Change-the-default-terminal)
 - [Customize the .bashrc](Customize-the-.bashrc)
 - [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
 
