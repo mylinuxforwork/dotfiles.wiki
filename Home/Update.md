@@ -8,6 +8,14 @@ You can force a clean re-installation of the dotfiles by removing the folder ~/d
 
 > Please note that you can create a backup of your existing configuration with the backup feature of the install script. It's recommended to remove the folder ~/dotfiles only after creating a backup. 
 
+# Single Command Update
+
+You can also update to the latest version by running the setup script again with
+
+```
+bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup.sh)
+```
+
 ## Update with GIT
 
 Please follow the steps to update from earlier dotfiles versions to 2.8.3
