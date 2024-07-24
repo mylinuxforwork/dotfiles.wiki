@@ -41,7 +41,9 @@ _protect .bashrc
 
 ```
 
-In this case you protect the nvim folder and the .bashrc file.
+In this case you protect the nvim folder and the .bashrc file. 
+
+> The _protect function is a helper function shipped with the ML4W Dotfiles.
 
 Next time you run the ML4W installer the script will detect the existing hook.sh and will offer to execute it.
 
@@ -82,6 +84,8 @@ _installPackagesYay "wlogout";
 ```
 
 The script will check if kitty and wlogout is already installed and install them if not.
+
+> The _installPackagesPacman and _installPackagesYay functions are a helper function shipped with the ML4W Dotfiles.
 
 You can also uninstall packages if needed.
 
