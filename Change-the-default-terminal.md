@@ -14,5 +14,5 @@ Open the ML4W Dotfiles App and the tab system.
 
 Replace alacritty with kitty and save you change.
 
-From now on kitty opens with SUPER + Return, clicking on the package update module or the network module.
+From now on kitty opens with <kbd>SUPER</kbd> + <kbd>Return</kbd>, clicking on the package update module or the network module.
 
