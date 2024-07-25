@@ -1,10 +1,12 @@
-The installation script will prepare the all files in a folder ~/dotfiles-versions/[version] before starting the copy of the files into the final destination ~/dotfiles/
+The installation script will prepare the all files in a folder ~/dotfiles-versions/[version] before starting the copy of the files into the final destination ~/dotfiles/. You can modify the prepared dotfiles with a hook script to protect your personal adjustments and you can install additional packages with a post script.
+
+## Protecting your own dotfiles adjustments with the hook.sh
+
+> If you want to create the files manually copy the prepared templates from here https://github.com/mylinuxforwork/dotfiles/tree/main/.install/templates
 
 If you want to modify the installation files just before the copy procedure starts, you can create a file hook.sh in the folder ~/dotfiles-versions/
 
 With this hook script you can protect your own customization of files in ~/dotfiles from getting overwritten by an update of new version of the ML4W Dotfiles.
-
-## Protecting your own dotfiles adjustments with the hook.sh
 
 The following information describes as an example how you can protect your customization of the .bashrc and nvim folder in ~/dotfiles.
 
