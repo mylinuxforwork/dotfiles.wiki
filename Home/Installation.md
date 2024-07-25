@@ -8,6 +8,10 @@ The installation script will create a backups from configurations of your .confi
 
 If possible, please create a snapshot of your current system if snapper or Timeshift is installed and available.
 
+You can decide between the following packages:
+- ML4W Dotfiles Rolling Release (main branch including the latest commits)
+- ML4W Dotfiles $latest_version (latest tagged release)
+
 ## Installation (Recommended)
 
 The easiest way is to use the setup.sh script. The script will download all files from GitHub and start the installation.
