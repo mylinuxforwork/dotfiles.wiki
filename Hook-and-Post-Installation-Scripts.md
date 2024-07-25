@@ -1,6 +1,6 @@
 The installation script will prepare the all files in a folder ~/dotfiles-versions/[version] before starting the copy of the files into the final destination ~/dotfiles/. You can modify the prepared dotfiles with a hook script to protect your personal adjustments and you can install additional packages with a post script.
 
-## Protecting your own dotfiles adjustments with the hook.sh
+## Protecting your own dotfiles adjustments with hook.sh
 
 > If you want to create the files manually copy the prepared templates from here https://github.com/mylinuxforwork/dotfiles/tree/main/.install/templates
 
