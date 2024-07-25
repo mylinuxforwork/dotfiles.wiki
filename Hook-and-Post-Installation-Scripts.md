@@ -12,7 +12,7 @@ The following information describes as an example how you can protect your custo
 
 After installing the ML4W Dotfiles you will find the file hook.tpl in ~/dotfiles-version
 
-Rename the file and make it give executable:
+Rename the file and make it executable:
 
 ```
 mv hook.tpl hook.sh
