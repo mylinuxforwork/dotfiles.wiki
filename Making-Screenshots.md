@@ -26,6 +26,8 @@ XDG_SCREENSHOTS_DIR="$HOME/Pictures/screenshots"
 
 If you select edit as the last option the created screenshot will be opened in Pinta. Pinta allows basic imaging editing tasks.
 
+![image](https://github.com/user-attachments/assets/a7817a5d-8da4-46a8-8fdf-c0ce708c6fe0)
+
 You can change the screenshot editor in the ML4W Settings App:
 
 ![image](https://github.com/user-attachments/assets/1ebaf295-fdc0-4748-a308-507c656c7f51)
