@@ -10,6 +10,7 @@
 ##### Usage and Configuration
 - [Launch Hyprland](Launch-Hyprland)
 - [Keybindings](Keybindings)
+- [Screenshots](Making-Screenshots)
 - [Game mode](Game-mode)
 - [Wallpapers](Wallpapers)
 - [Waybar](Waybar)
