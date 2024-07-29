@@ -1,6 +1,6 @@
 An advanced configuration of Hyprland for Arch Linux based distributions. This package includes an installation script to install and setup the required components.
 
-![image](uploads/964d54d46d1a602bb414311df48b1695/image.png)
+![image](https://github.com/user-attachments/assets/1a240ebd-79b9-4a23-81cc-2af461c5d4d9)
 
 > This Wiki is covering the latest features of the ML4W Dotfiles. Please make sure that the latest version of the ML4W Dotfiles is installed on your system. Follow the installation and update instructions.
 
@@ -54,6 +54,6 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 - Screenlock: hyprlock
 - GTK Theme Manager: nwg-look
 
-![image](uploads/0bf121e38ac2788af3c1445d3f1401ab/image.png)
+![image](https://github.com/user-attachments/assets/ea40cd8a-4912-4533-8451-853a57baf149)
 
 > PLEASE NOTE: Every Linux distribution and setup can be different. Therefore, I cannot guarantee that the installation will work everywhere. Installation on your own risk.
