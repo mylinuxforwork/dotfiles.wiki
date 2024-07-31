@@ -20,6 +20,7 @@
 - [Change the default terminal](Change-the-default-terminal)
 - [Customize the .bashrc](Customize-the-.bashrc)
 - [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
+- [Switch SDL Videodriver between Wayland and X11](Switch-SDL-Videodriver-between-Wayland-and-x11)
 
 ##### ML4W Apps
 - [ML4W Welcome App](ML4W-Welcome-App)
