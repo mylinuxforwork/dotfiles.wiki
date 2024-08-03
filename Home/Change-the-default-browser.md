@@ -1,4 +1,4 @@
-The default browser with 2.9.2.1 is Firefox. But you can use any browser as your default browser.
+The default browser is Firefox. But you can use any browser as your default browser.
 
 As an example, let's install brave.
 
