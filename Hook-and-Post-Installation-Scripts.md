@@ -2,7 +2,7 @@ The installation script will prepare the all files in a folder ~/dotfiles-versio
 
 ## Protecting your own dotfiles adjustments with hook.sh
 
-> If you want to create the files manually copy the prepared templates from here https://github.com/mylinuxforwork/dotfiles/tree/main/.install/templates
+> If you want to create the files manually copy the prepared templates from here https://github.com/mylinuxforwork/dotfiles/tree/main/install/templates
 
 If you want to modify the installation files just before the copy procedure starts, you can create a file hook.sh in the folder ~/dotfiles-versions/
 
