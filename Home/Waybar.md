@@ -24,7 +24,7 @@ In the JSON file you can define up to 10 Quicklinks and add them into the quickl
 {
     "custom/quicklink1": {
         "format": "",
-        "on-click": "~/dotfiles/.settings/browser.sh",
+        "on-click": "~/.config/ml4w/settings/browser.sh",
         "tooltip-format": "Open browser"
     }, 
     /*
@@ -36,7 +36,7 @@ In the JSON file you can define up to 10 Quicklinks and add them into the quickl
     */ 
     "custom/quicklink2": {
         "format": "",
-        "on-click": "~/dotfiles/.settings/filemanager.sh",
+        "on-click": "~/.config/ml4w/settings/filemanager.sh",
         "tooltip-format": "Open filemanager"
     }, 
     "group/quicklinks": {
@@ -70,9 +70,9 @@ Please check the configurations of the folders in ~/dotfiles/waybar/themes/
 
 A good starting point is to copy the the waybar starter theme.
 
-Copy the folder ~/dotfiles/waybar/themes/starter and name the copy for example to mytheme.
+Copy the folder ~/.config/waybar/themes/starter and name the copy for example to mytheme.
 
-Open the file ~/dotfiles/waybar/themes/mytheme/config.sh and give your theme a name 
+Open the file ~/.config/waybar/themes/mytheme/config.sh and give your theme a name 
 
 ```
 #!/bin/bash
