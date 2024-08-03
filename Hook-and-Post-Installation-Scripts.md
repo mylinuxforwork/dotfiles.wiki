@@ -32,7 +32,7 @@ source library/scripts.sh
 # Show Current version
 echo ":: Running hook for ML4W Dotfiles $version"
 
-# If you made adjustments in the ~/dotfiles folder 
+# If you made adjustments in the installation folder e.g., ~/dotfiles folder 
 # you can protect the files and folders from being overwritten by updates.
 
 _protect .config/nvim
