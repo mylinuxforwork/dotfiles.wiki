@@ -51,13 +51,13 @@ You can disable the cache in the ML4W Settings App.
 You can clear the cache in the ML4W Settings App or with 
 
 ```
-~/dotfiles/hypr/scripts/wallpaper.sh clearcache
+~/.config/hypr/scripts/wallpaper.sh clearcache
 ```
 
 You can regenerate the version of the current wallpaper with
 
 ```
-~/dotfiles/hypr/scripts/wallpaper.sh regenerate
+~/.config/hypr/scripts/wallpaper.sh regenerate
 ```
 
 ## Wallpaper for sddm
