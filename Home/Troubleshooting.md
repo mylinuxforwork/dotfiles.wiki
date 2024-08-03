@@ -74,9 +74,6 @@ yay -S hypridle hyprlock
 
 ## GTK apps not using dark theme
 
-
-## Waybar is not loading
-
 Please try to install xdg-desktop-portal-gtk
 
 ```
