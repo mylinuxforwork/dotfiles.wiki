@@ -16,6 +16,10 @@ You can also update to the latest version by running the setup script again with
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup.sh)
 ```
 
+The script will ask for an installation folder. Please enter a folder name without spaces. The script will create the folder for you and continue with the installation.
+
+You can also install multiple versions of the ML4W Dotfiles in parallel in different folders. You can switch between the folders with the included activation script (only works with > 2.9.5). 
+
 ## Update with GIT
 
 Please follow the steps to update from earlier dotfiles versions to 2.8.3
