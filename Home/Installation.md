@@ -21,6 +21,7 @@ Just copy/enter the following command into your terminal.
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup.sh)
 ```
+The script will ask for an installation folder. Please enter a folder name without spaces. The script will create the folder for you and continue with the installation.
 
 ## Installation with GIT
 
