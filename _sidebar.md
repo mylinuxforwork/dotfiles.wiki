@@ -6,7 +6,7 @@
   - [Uninstall](Uninstall)
   - [Installation in a KVM Virtual Machine](Installation-in-a-KVM-virtual-machine)
   - [Hook and Post Installation Scripts](Hook-and-Post-Installation-Scripts)
-  - [Activate another ML4W Dotfiles installation](Active-another-ML4W-Dotfiles-installation)
+  - [Activate another ML4W Dotfiles installation](Activate-another-ML4W-Dotfiles-installation)
 
 ##### Usage and Configuration
 - [Launch Hyprland](Launch-Hyprland)
