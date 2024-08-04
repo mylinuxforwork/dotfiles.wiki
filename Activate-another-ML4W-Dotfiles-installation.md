@@ -1,5 +1,7 @@
 With the installation script you can install multiple ML4W Dotfiles in parallel. This is useful if you want to switch between different configurations or to test your individual adjustments.
 
+> The ML4W Dotfiles version you want to activate must be 2.9.5 or higher.
+
 To activate another ML4W Dotfiles installation please execute:
 
 ```
