@@ -10,7 +10,7 @@ If possible, please create a snapshot of your current system if snapper or Times
 
 You can decide between the following packages:
 - ML4W Dotfiles Rolling Release (main branch including the latest commits)
-- ML4W Dotfiles $latest_version (latest tagged release)
+- ML4W Dotfiles Latest Version (latest tagged release)
 
 ## Installation (Recommended)
 
