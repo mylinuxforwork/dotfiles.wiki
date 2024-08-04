@@ -2,7 +2,9 @@ With the installation script you can install multiple ML4W Dotfiles in parallel.
 
 To activate another ML4W Dotfiles installation please execute:
 
+```
 ~/dotfiles-versions/activate.sh
+```
 
 Or open the ML4W Welcome App and select Activate another ML4W Dotfiles folder.
 
