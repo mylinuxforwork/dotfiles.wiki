@@ -1,9 +1,21 @@
-Copy the automation.tpl to automation.sh and make it executable
+Nearly all steps of the installation/update script can be automated to reduce the time for the installation significantly if you want to keep your dotfiles up-to-date with the rolling release.
+
+## Preparing the automation.sh file
+
+After an initial installetion you will find an automation template in the folder ~/dotfiles-versions.
+
+Copy the automation.tpl to automation.sh and make it executable:
 
 ```
 cp automation.tpl automation.sh
 chmod +x automation.sh
 ```
+
+Just run the installer again to see the defined installation steps automated.
+In case of an upcoming update or new installation the defined steps will be executed automatically.
+
+You can deactive the automation by renaming the file to automation.bak.
+
 ## Overview of the available automation parameter
 
 ```
