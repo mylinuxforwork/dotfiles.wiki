@@ -1,6 +1,14 @@
+Copy the automation.tpl to automation.sh and make it executable
+
+```
+cp automation.tpl automation.sh
+chmod +x automation.sh
+```
+## Overview of the available automation parameter
+
 ```
 #!/bin/bash
-# Find the latest automation variables here:
+# Find the latest automation parameters here:
 # https://github.com/mylinuxforwork/dotfiles/wiki/Automation-of-the-installation-and-update
 
 # -----------------------------------------------------
