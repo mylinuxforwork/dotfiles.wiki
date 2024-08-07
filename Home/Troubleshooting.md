@@ -14,7 +14,7 @@ If not, you need to install the missing packages manually.
 
 This is not a problem. Just reboot as suggested after the update and the error message is gone. 
 
-From 2.9.5 the ML4W Dotfiles will be installed in a new file structure and the starship.toml has been moved to another location. 
+From 2.9.5 onwards the ML4W Dotfiles will be installed in a new file structure and the starship.toml has been moved to another location. 
 
 ## Waybar is not loading
 
