@@ -16,7 +16,7 @@ The waybar status bar includes a section for quicklinks.
 
 ![image](uploads/6197eb3b5dfa5eb16691c1254c39acdc/image.png)
 
-The icon for ChatGPT and Settings are fixed. All the other icons can be customized or extended in ~/dotfiles/.settings/waybar-quicklinks.json
+The icon for ChatGPT and Settings are fixed. All the other icons can be customized or extended in ~/.config/ml4w/settings/waybar-quicklinks.json
 
 In the JSON file you can define up to 10 Quicklinks and add them into the quicklinks group in Waybar:
 
