@@ -10,6 +10,12 @@ Please run the diagnosis to see if all essential packages and related commands a
 
 If not, you need to install the missing packages manually.
 
+## At the end of the update from earlier versions to 2.9.5 or higher I see an error message in the terminal
+
+This is not a problem. Just reboot as suggested after the update and the error message is gone. 
+
+From 2.9.5 the ML4W Dotfiles will be installed in a new file structure and the starship.toml has been moved to another location. 
+
 ## Waybar is not loading
 
 The effect that waybar isn't loading usually happens after a fresh installation of the ML4W Dotfiles. The reason is the start of the xdg-desktop-portal-gtk process. It also can happen when you start Hyprland from tty the second time.
