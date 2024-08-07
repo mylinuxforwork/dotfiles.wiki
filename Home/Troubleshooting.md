@@ -37,6 +37,20 @@ Please also make sure that xdg-desktop-portal-gnome is not installed in parallel
 
 If there is still this issue, please uninstall xdg-desktop-portal-gtk. If dark mode is required install dolphin, qt6ct and enable breeze and darker colors to get a filemanager in dark mode.
 
+## No dark theme on GTK4 apps
+
+The package xdg-desktop-portal-gtk is not installed. 
+
+Can be installed with the Post Installation Script from the ML4W Welcome App - 3 dots menu.
+
+Or with
+
+```
+sudo pacman -S xdg-desktop-portal-gtk
+```
+
+And then reboot your system.
+
 ## rofi (application launcher) is not working
 
 If the installation of rofi-wayland fails in the installation/update procedure please try to install it manually:
