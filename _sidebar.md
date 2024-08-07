@@ -7,7 +7,7 @@
   - [Installation in a KVM Virtual Machine](Installation-in-a-KVM-virtual-machine)
   - [Hook and Post Installation Scripts](Hook-and-Post-Installation-Scripts)
   - [Activate another ML4W Dotfiles installation](Activate-another-ML4W-Dotfiles-installation)
-  - [Automation of the installation and update](Automation-of-the-installation-and-update)
+  - [Automate the installation and update](Automation-of-the-installation-and-update)
   - [Using the ML4W Dotfiles on other Distributions](Using-ML4W-Dotfiles-on-other-distributions)
 
 ##### Usage and Configuration
