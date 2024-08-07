@@ -1,6 +1,7 @@
 Here are the most important keybindings that you need to know to start with the ML4W Dotfiles and Hyprland:
 
 - <kbd>SUPER</kbd> + <kbd>RETURN</kbd>: Alacritty
+- <kbd>SUPER</kbd> + <kbd>B</kbd>: Firefox
 - <kbd>SUPER</kbd> + <kbd>CTRL</kbd> + <kbd>RETURN</kbd>: rofi application launcher
 - <kbd>SUPER</kbd> + <kbd>SHIFT</kbd> + <kbd>W</kbd>: Change wallpaper
 - <kbd>SUPER</kbd> + <kbd>PRINT</kbd>: Screenshot
