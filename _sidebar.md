@@ -12,7 +12,7 @@
 - [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
 - [Switch SDL Videodriver between Wayland and X11](Switch-SDL-Videodriver-between-Wayland-and-x11)
 
-##### Usage and Configuration
+##### Usage
 - [Launch Hyprland](Launch-Hyprland)
 - [Keybindings](Keybindings)
 - [Screenshots](Making-Screenshots)
