@@ -1,14 +1,16 @@
 #### [Home](Home)
 
 ##### Installation
-  - [Installation](Installation)
-  - [Update](Update)
-  - [Uninstall](Uninstall)
-  - [Installation in a KVM Virtual Machine](Installation-in-a-KVM-virtual-machine)
-  - [Hook and Post Installation Scripts](Hook-and-Post-Installation-Scripts)
-  - [Activate another ML4W Dotfiles installation](Activate-another-ML4W-Dotfiles-installation)
-  - [Automate the installation and update](Automation-of-the-installation-and-update)
-  - [Using the ML4W Dotfiles on other Distributions](Using-ML4W-Dotfiles-on-other-distributions)
+- [Installation](Installation)
+- [Update](Update)
+- [Uninstall](Uninstall)
+- [Installation in a KVM Virtual Machine](Installation-in-a-KVM-virtual-machine)
+- [Hook and Post Installation Scripts](Hook-and-Post-Installation-Scripts)
+- [Activate another ML4W Dotfiles installation](Activate-another-ML4W-Dotfiles-installation)
+- [Automate the installation and update](Automation-of-the-installation-and-update)
+- [Using the ML4W Dotfiles on other Distributions](Using-ML4W-Dotfiles-on-other-distributions)
+- [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
+- [Switch SDL Videodriver between Wayland and X11](Switch-SDL-Videodriver-between-Wayland-and-x11)
 
 ##### Usage and Configuration
 - [Launch Hyprland](Launch-Hyprland)
@@ -16,14 +18,15 @@
 - [Screenshots](Making-Screenshots)
 - [Game mode](Game-mode)
 - [Wallpapers](Wallpapers)
-- [Waybar](Waybar)
 - [Screenlock, suspend and DPMS](Screenlock,-suspend-and-DPMS)
+
+##### Customization
+- [How to customize the ML4W Dotfiles](How-to-customize-the-ML4W-Dotfiles)
+- [Customize Waybar](Waybar)
 - [Configuration Variations](Configuration-Variations)
 - [Change the default browser](Change-the-default-browser)
 - [Change the default terminal](Change-the-default-terminal)
 - [Customize the .bashrc](Customize-the-.bashrc)
-- [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
-- [Switch SDL Videodriver between Wayland and X11](Switch-SDL-Videodriver-between-Wayland-and-x11)
 
 ##### ML4W Apps
 - [ML4W Welcome App](ML4W-Welcome-App)
