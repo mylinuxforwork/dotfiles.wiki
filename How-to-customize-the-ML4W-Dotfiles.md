@@ -22,6 +22,10 @@ The ML4W Dotfiles Settings App gives you access to Waybar settings e.g., time/da
 
 The ML4W Hyprland App enables you to customize nearly all variables of Hyprland. You can define the window border size, gaps, blur settings, shadows and much more.
 
+## Waybar Themes
+
+The ML4W Dotfiles include a selection of themes for the status bar waybar. You can also add your own themes by using the waybar starter theme. https://github.com/mylinuxforwork/dotfiles/wiki/Hook-and-Post-Installation-Scripts
+
 ## Using the custom.conf
 
 ![image](https://github.com/user-attachments/assets/ab828f3a-b310-4eea-9c08-a85781316e62)
