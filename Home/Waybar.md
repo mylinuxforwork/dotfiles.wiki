@@ -24,27 +24,36 @@ In the JSON file you can define up to 10 Quicklinks and add them into the quickl
 {
     "custom/quicklink1": {
         "format": "",
-        "on-click": "~/.config/ml4w/settings/browser.sh",
-        "tooltip-format": "Open browser"
+        "on-click": "chromium",
+        "tooltip-format": "Open Chromium"
     }, 
-    /*
-    "custom/quicklink1": {
+    "custom/quicklink2": {
         "format": "",
-        "on-click": "firefox",
+        "on-click": "~/.config/ml4w/settings/browser.sh",
         "tooltip-format": "Open Firefox"
     },
-    */ 
-    "custom/quicklink2": {
+    "custom/quicklink3": {
         "format": "",
         "on-click": "~/.config/ml4w/settings/filemanager.sh",
         "tooltip-format": "Open filemanager"
     }, 
+    "custom/quicklink4": {
+        "format": "",
+        "on-click": "betterbird",
+        "tooltip-format": "Open Betterbird"
+    }, 
+    "custom/quicklinkempty": {
+    }, 
     "group/quicklinks": {
         "orientation": "horizontal",
         "modules": [
-            "custom/quicklink1",
-            "custom/quicklink2"
-         ]
+            "custom/quicklink2",
+            "custom/quicklink3",
+            /*
+            "custom/quicklink4",
+            */
+            "custom/quicklinkempty"
+        ]
     }
 }
 ```
