@@ -8,7 +8,7 @@ Install kitty with
 sudo pacman -S kitty
 ```
 
-Open the ML4W Dotfiles App and the tab system.
+Open the ML4W Dotfiles Settings App and the tab system.
 
 ![image](https://github.com/user-attachments/assets/a27ea90a-dc57-4953-98cc-01edf920e1f5)
 
