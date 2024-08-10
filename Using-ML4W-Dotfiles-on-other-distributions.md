@@ -3,6 +3,7 @@
 The ML4W Dotfiles are shipped with a comprehensive Hyprland configuration. Some scripts (check for updates) are implemented for Arch only but the general configurations could also work on other distributions.
 
 Please make sure that the following packages are installed on your system:
+* Required packages: https://github.com/mylinuxforwork/dotfiles/blob/main/install/required.sh
 * General packages: https://github.com/mylinuxforwork/dotfiles/blob/main/install/packages/general-packages.sh
 * Hyprland packages: https://github.com/mylinuxforwork/dotfiles/blob/main/install/packages/hyprland-packages.sh
 * (Optional: Qtile packages: https://github.com/mylinuxforwork/dotfiles/blob/main/install/packages/qtile-packages.sh)
