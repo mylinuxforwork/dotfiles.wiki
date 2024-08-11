@@ -1,5 +1,7 @@
 You can use the integrated update feature to update your dotfiles to the main or rolling release whenever you want.
 
+YouTube Video [https://youtu.be/_S0C53xaoAo](https://youtu.be/_S0C53xaoAo)
+
 ![Update](uploads/4e965383afb3025f3d4219ee9615d6fb/welcome-update-dotfiles.png)
 
 Start the ML4W Welcome App. You will see a notification when an update is available. You can start the update or re-installation of the ML4W Dotfiles at any time.
