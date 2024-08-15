@@ -4,6 +4,8 @@ You can switch between bash and zsh with the ML4W Welcome App.
 
 ## Configure zsh
 
+### oh-my-zsh
+
 The zsh configuration is based on oh-my-zsh to manage plugins and oh-my-posh to setup the promt. The following plugins are installed:
 
 ```
@@ -20,6 +22,7 @@ plugins=(
     dirhistory
 )
 ```
+### FZF
 
 The keybinidng for FZF key is CTRL + R for fuzzy history finder
 
