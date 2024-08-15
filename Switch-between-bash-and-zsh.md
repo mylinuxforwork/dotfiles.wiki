@@ -36,4 +36,17 @@ If you want to overwrite a shipped file, copy the file into the subfolder custom
 
 Your customization is protected from ML4W Updates.
 
- 
+## Customize the .bashrc
+
+The .bashrc is loading the files from folder ~/.config/bashrc in the following order:
+
+* 00-init
+* 10-aliases
+* 20-customization
+* 30-autostart
+
+You can inject a custom file into the loading order. If you want to inject a file after 20-customization, create a file 25-my-additions.
+
+If you want to overwrite a shipped file, copy the file into the subfolder custom. 
+
+Your customization is protected from ML4W Updates.
