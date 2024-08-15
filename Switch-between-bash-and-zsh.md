@@ -21,6 +21,9 @@ plugins=(
 )
 ```
 
+The keybinidng for FZF key is CTRL + R for fuzzy history finder
+
+
 ## Customize the .zshrc
 
 The .zshrc is loading the files from folder ~/.config/zshrc in the following order:
