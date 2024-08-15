@@ -11,6 +11,7 @@
 - [Using the ML4W Dotfiles on other Distributions](Using-ML4W-Dotfiles-on-other-distributions)
 - [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
 - [Switch SDL Videodriver between Wayland and X11](Switch-SDL-Videodriver-between-Wayland-and-x11)
+- [Switch between bash and zsh](Switch-between-bash-and-zsh)
 
 ##### Usage
 - [Launch Hyprland](Launch-Hyprland)
