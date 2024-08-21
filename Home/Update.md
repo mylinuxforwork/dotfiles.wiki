@@ -37,9 +37,9 @@ cd ~/Downloads
 git clone --depth=1 https://github.com/mylinuxforwork/dotfiles.git
 
 # 4.) Change into the dotfiles folder
-cd dotfiles
+cd dotfiles/bin
 
 # 5.) Start the installation
-./install.sh
+./ml4w-hyprland-setup
 
 ```
