@@ -2,7 +2,7 @@ Nearly all steps of the installation/update script can be automated to reduce th
 
 ## Preparing the automation.sh file
 
-After an initial installetion you will find an automation template in the folder ~/dotfiles-versions.
+After an initial installetion you will find an automation template in the folder ~/.ml4w-hyprland
 
 Copy the automation.tpl to automation.sh and make it executable:
 
@@ -52,18 +52,10 @@ automation_dotfilesfolder="dotfiles"
 automation_backup=true
 
 # -----------------------------------------------------
-# INSTALLTION
+# INSTALLATION
 # true: Start the installation of new packages
 # -----------------------------------------------------
 automation_installation=true
-
-# -----------------------------------------------------
-# INSTALLATION PROFILE
-# Hyprland: Will install Hyprland
-# Qtile: Will install Qtile
-# Hyprland,Qtile: Will install Hyprland and Qtile
-# -----------------------------------------------------
-automation_profile="Hyprland"
 
 # -----------------------------------------------------
 # FLATPAK
