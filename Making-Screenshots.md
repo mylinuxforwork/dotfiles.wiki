@@ -8,19 +8,13 @@ Please follow the screenshot wizzard.
 
 By default screenshots will be stored in the $HOME/Pictures directory. 
 
-To change the screenshot directory please open the file ~/.config/user-dirs.dirs and add the variable XDG_SCREENSHOTS_DIR at the end:
+To change the screenshot folder, open ~/.config/ml4w/settings/screenshot-folder.sh
 
-```
-XDG_DESKTOP_DIR="$HOME/Desktop"
-XDG_DOWNLOAD_DIR="$HOME/Downloads"
-XDG_TEMPLATES_DIR="$HOME/Templates"
-XDG_PUBLICSHARE_DIR="$HOME/Public"
-XDG_DOCUMENTS_DIR="$HOME/Documents"
-XDG_MUSIC_DIR="$HOME/Music"
-XDG_PICTURES_DIR="$HOME/Pictures"
-XDG_VIDEOS_DIR="$HOME/Videos"
-XDG_SCREENSHOTS_DIR="$HOME/Pictures/screenshots"
-```
+## Change the screenshot filename format
+
+By default screenshots will be stored in the $HOME/Pictures directory. 
+
+To change the screenshot folder, open ~/.config/ml4w/settings/screenshot-filename.sh
 
 ## Screenshot Editor
 
