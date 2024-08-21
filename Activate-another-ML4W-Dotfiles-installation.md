@@ -7,7 +7,7 @@ You can also copy, paste and rename an existing dotfiles folder of an ML4W Dotfi
 To activate another ML4W Dotfiles installation please execute:
 
 ```
-~/dotfiles-versions/activate.sh
+~/.ml4w-hyprland/activate.sh
 ```
 
 Or open the ML4W Welcome App and select Activate another ML4W Dotfiles folder.
