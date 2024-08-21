@@ -14,13 +14,28 @@ You can decide between the following packages:
 
 ## Installation (Recommended)
 
-The easiest way is to use the setup.sh script. The script will download all files from GitHub and start the installation.
+### Main Release
 
+You can install the latest main release with the setup.sh script. The script will download all files from GitHub and start the installation.
 Just copy/enter the following command into your terminal.
 
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup.sh)
 ```
+
+### Rolling Release (Latest Commits)
+
+You can install the rolling release with the latest commits with your preferred AUR helper.
+
+```
+yay -S ml4w-hyprland-git
+```
+After the installation, you can start the setup with the command
+
+```
+ml4w-hyprland-setup
+```
+### Installation folder
 
 The script will ask for an installation folder. Please enter a folder name without spaces. The script will create the folder for you and continue with the installation.
 
@@ -38,9 +53,9 @@ cd ~/Downloads
 git clone --depth=1 https://github.com/mylinuxforwork/dotfiles.git
 
 # 3.) Change into the dotfiles folder
-cd dotfiles
+cd dotfiles/bin
 
 # 4.) Start the installation
-./install.sh
+./ml4w-hyprland-setup
 
 ```
