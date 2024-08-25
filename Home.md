@@ -31,7 +31,7 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 
 > **For Manjaro users:** Hyprland and required packages are under ongoing development. That's why it could be possible that some packages are not immediatly available on Manjaro. But usually, the packages will be published later. Maybe you can install required packages manually.
 
-> **For Arco Linux users:** Please reinstall/force the installation of all packages during the installation/update process of the install script. The script will also offer to remove ttf-ms-fonts if installed to avoid issues with icons on waybar. 
+> **For Arco Linux users**: Please install hyprutils first with `yay -S extra/hyprutils`
 
 ## Main packages
 
