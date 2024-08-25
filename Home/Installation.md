@@ -14,7 +14,7 @@ You can decide between the following packages:
 
 ## Installation (Recommended)
 
-### Main Release (Planned for 25th of August late afternoon CET)
+### Main Release
 
 You can install the main release with the latest commits with your preferred AUR helper.
 
