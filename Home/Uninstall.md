@@ -4,7 +4,7 @@ You can use your AUR Helper to uninstall the ML4W Dotfiles:
 yay -R ml4w-hyprland
 ```
 
-or
+or (for Rolling Release)
 
 ```
 yay -R ml4w-hyprland-git
