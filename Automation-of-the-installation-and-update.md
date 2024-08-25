@@ -45,6 +45,13 @@ automation_paralleldownloads=true
 automation_dotfilesfolder="dotfiles"
 
 # -----------------------------------------------------
+# OPTIONAL PACKAGES
+# true: Offer the installation of optional packages
+# false: Skip the installation of optional packages
+# -----------------------------------------------------
+automation_optional=false
+
+# -----------------------------------------------------
 # BACKUP OF YOUR DOTFILES
 # true: Create a backup and archive it
 # false: Skip the backup
@@ -52,17 +59,10 @@ automation_dotfilesfolder="dotfiles"
 automation_backup=true
 
 # -----------------------------------------------------
-# INSTALLATION
+# INSTALLTION
 # true: Start the installation of new packages
 # -----------------------------------------------------
 automation_installation=true
-
-# -----------------------------------------------------
-# FLATPAK
-# true: Flatpak will be installed
-# true: Flatpak will be skipped
-# -----------------------------------------------------
-automation_flatpak=false
 
 # -----------------------------------------------------
 # VM SUPPORT
@@ -96,10 +96,17 @@ automation_hook=false
 
 # -----------------------------------------------------
 # BASH RC
-# true: Install the .bashrc
+# true: Install the ML4W .bashrc
 # false: Keep existing .bashrc
 # -----------------------------------------------------
 automation_bashrc=true
+
+# -----------------------------------------------------
+# ZSH RC
+# true: Install the ML4W .zshrc
+# false: Keep existing .zshrc
+# -----------------------------------------------------
+automation_zshrc=true
 
 # -----------------------------------------------------
 # NEOVIM
