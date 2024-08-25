@@ -2,7 +2,7 @@ The ML4W Dotfiles are shipped with grimblast. You can open the screenshot menu w
 
 Please follow the screenshot wizzard.
 
-![image](https://github.com/user-attachments/assets/9086246c-0ae3-40d1-a633-10855ae0b043)
+![image](https://github.com/user-attachments/assets/9a711ff7-3639-4825-b1a4-7bba0d2ad75d)
 
 ## Change the screenshot directory
 
