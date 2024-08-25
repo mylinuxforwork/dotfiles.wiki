@@ -16,6 +16,17 @@ You can decide between the following packages:
 
 ### Main Release
 
+You can install the main release with the latest commits with your preferred AUR helper.
+
+```
+yay -S ml4w-hyprland
+```
+After the installation, you can start the setup with the command
+
+```
+ml4w-hyprland-setup
+```
+
 You can install the latest main release with the setup.sh script. The script will download all files from GitHub and start the installation.
 Just copy/enter the following command into your terminal.
 
