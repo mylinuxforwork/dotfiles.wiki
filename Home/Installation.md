@@ -27,13 +27,6 @@ After the installation, you can start the setup with the command
 ml4w-hyprland-setup
 ```
 
-You can install the latest main release with the setup.sh script. The script will download all files from GitHub and start the installation.
-Just copy/enter the following command into your terminal.
-
-```
-bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup.sh)
-```
-
 ### Rolling Release (Latest Commits)
 
 You can install the rolling release with the latest commits with your preferred AUR helper.
@@ -55,7 +48,7 @@ The script will ask for an installation folder. Please enter a folder name witho
 
 You can also install multiple versions of the ML4W Dotfiles in parallel in different folders. You can switch between the folders with the included activation script (only works with 2.9.5 or higher). 
 
-## Installation with GIT
+## Installation with GIT (Rolling Release)
 
 You can install the dotfiles by cloning the latest version (rolling release):
 
