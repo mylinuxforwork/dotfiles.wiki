@@ -35,6 +35,9 @@ After the installation, you can start the setup with the command
 ```
 ml4w-hyprland-setup
 ```
+
+> For Arco Linux users: Please install hyprutils first with `yay -S extra/hyprutils`
+
 ### Installation folder
 
 The script will ask for an installation folder. Please enter a folder name without spaces. The script will create the folder for you and continue with the installation.
