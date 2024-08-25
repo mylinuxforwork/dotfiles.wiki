@@ -1,21 +1,18 @@
-You can use the integrated update feature to update your dotfiles to the main or rolling release whenever you want.
-
-YouTube Video [https://youtu.be/_S0C53xaoAo](https://youtu.be/_S0C53xaoAo)
-
-![Update](uploads/4e965383afb3025f3d4219ee9615d6fb/welcome-update-dotfiles.png)
-
 Start the ML4W Welcome App. You will see a notification when an update is available. You can start the update or re-installation of the ML4W Dotfiles at any time.
-
-You can force a clean re-installation of the dotfiles by removing the folder ~/dotfiles before starting the installation.
 
 > Please note that you can create a backup of your existing configuration with the backup feature of the install script. It's recommended to remove the folder ~/dotfiles only after creating a backup. 
 
-## Single Command Update
+## Update with your AUR Helper
 
-You can also update to the latest version by running the setup script again with
+You can use your AUR Helper to update the packages on your system.
 
 ```
-bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup.sh)
+yay
+```
+After the installation, you can start the update with the command
+
+```
+ml4w-hyprland-setup
 ```
 
 The script will ask for an installation folder. Please enter a folder name without spaces. The script will create the folder for you and continue with the installation.
