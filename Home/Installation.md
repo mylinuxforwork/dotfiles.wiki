@@ -1,4 +1,4 @@
-![screenshot_01062024_140710](uploads/69c4b9363536f5e5199e5d0eefe58143/screenshot_01062024_140710.png)
+![image](https://github.com/user-attachments/assets/a6f96f27-85d9-45bf-b121-bc444803ee3d)
 
 ## Before you start
 
