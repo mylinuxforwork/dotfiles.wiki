@@ -1,6 +1,6 @@
 After starting the ML4W dotfiles for the first time, the ML4W Welcome App opens. This app is the starting point to discover the Hyprland setup.
 
-[![Screenshot](uploads/091050950052e9a116b0c117f108a5a7/screenshot-welcome.app.png)](uploads/091050950052e9a116b0c117f108a5a7/screenshot-welcome.app.png)
+![image](https://github.com/user-attachments/assets/91964ef5-9844-4694-b7b9-ff6602a63377)
 
 You can also start the Welcome App from the terminal with 
 ```
