@@ -1,3 +1,15 @@
+You can use your AUR Helper to uninstall the ML4W Dotfiles:
+
+```
+yay -R ml4w-hyprland
+```
+
+or
+
+```
+yay -R ml4w-hyprland-git
+```
+
 You can use the integrated uninstallation function (ML4W Dotfiles Uninstaller App) to remove the ML4W Dotfiles from your system.
 
 Please select "Uninstall Dotfiles" from the ML4W Welcome App or execute ~/dotfiles/uninstall.sh
