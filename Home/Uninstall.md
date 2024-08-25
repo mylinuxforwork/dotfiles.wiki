@@ -1,3 +1,5 @@
+## Removing the package
+
 You can use your AUR Helper to uninstall the ML4W Dotfiles:
 
 ```
@@ -9,6 +11,10 @@ or (for Rolling Release)
 ```
 yay -R ml4w-hyprland-git
 ```
+
+## Removing your configuration
+
+![image](https://github.com/user-attachments/assets/501c415a-b723-4dcc-b412-ae089838bf42)
 
 You can use the integrated uninstallation function (ML4W Dotfiles Uninstaller App) to remove the ML4W Dotfiles from your system.
 
