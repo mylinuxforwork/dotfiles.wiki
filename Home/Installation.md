@@ -9,10 +9,12 @@ The installation script will create a backups from configurations of your .confi
 If possible, please create a snapshot of your current system if snapper or Timeshift is installed and available.
 
 You can decide between the following packages:
+- ML4W Dotfiles Main Release (latest tagged release)
 - ML4W Dotfiles Rolling Release (main branch including the latest commits)
-- ML4W Dotfiles Latest Version (latest tagged release)
 
-## Installation (Recommended)
+YouTube Video [https://youtu.be/6B4Kf30CWLg](https://youtu.be/6B4Kf30CWLg)
+
+## Installation
 
 ### Main Release
 
