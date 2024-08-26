@@ -23,7 +23,7 @@ The installation should work on all Arch Linux based distributions.
 
 The ML4W Dotfiles are tested with the following Arch based distributions:
 
-- Arch Linux (recommended)
+- Arch Linux
 - EndeavourOS
 - Manjaro Linux
 - Garuda Linux
