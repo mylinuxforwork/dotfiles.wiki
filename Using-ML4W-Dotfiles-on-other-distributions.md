@@ -15,15 +15,10 @@ cd ~/Downloads
 git clone --depth=1 https://github.com/mylinuxforwork/dotfiles.git
 
 # 3.) Change into the dotfiles folder
-cd dotfiles
+cd dotfiles/share/dotfiles
 
 # 4.) Copy the dotfiles to your home directory
-cp -r dotfiles ~/
+cp -r . ~/.config
 
-# 5.) Execute the activation script
-./activate.sh
-
-# 5.) Reboot
-reboot
 ```
 Some system related scripts will not work. But feel free to share your experiences.
