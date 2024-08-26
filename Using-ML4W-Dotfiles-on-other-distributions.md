@@ -3,7 +3,7 @@
 The ML4W Dotfiles are shipped with a comprehensive Hyprland configuration. Some scripts (check for updates) are implemented for Arch only but the general configurations could also work on other distributions.
 
 Please make sure that the following packages are installed on your system:
-* Required packages: https://github.com/mylinuxforwork/dotfiles/tree/main/share/packages
+* Required packages: https://aur.archlinux.org/cgit/aur.git/tree/PKGBUILD?h=ml4w-hyprland
 
 Follow the steps to install the dotfiles:
 
