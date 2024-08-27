@@ -28,6 +28,7 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 - Manjaro Linux
 - Garuda Linux
 - Arco Linux
+- CachyOS
 
 > **For Manjaro users:** Hyprland and required packages are under ongoing development. That's why it could be possible that some packages are not immediatly available on Manjaro. But usually, the packages will be published later. Maybe you can install required packages manually.
 
