@@ -1,16 +1,16 @@
-The installation script will prepare the all files in a folder ~/dotfiles-versions/[version] before starting the copy of the files into the final destination ~/dotfiles/. You can modify the prepared dotfiles with a hook script to protect your personal adjustments and you can install additional packages with a post script.
+The installation script will prepare the all files in a folder ~/.ml4w-hyprland/[version] before starting the copy of the files into the final destination, e.g., ~/dotfiles/. You can modify the prepared dotfiles with a hook script to protect your personal adjustments and you can install additional packages with a post script.
 
 ## Protecting your own dotfiles adjustments with hook.sh
 
 > If you want to create the files manually copy the prepared templates from here https://github.com/mylinuxforwork/dotfiles/tree/main/share/templates
 
-If you want to modify the installation files just before the copy procedure starts, you can create a file hook.sh in the folder ~/dotfiles-versions/
+If you want to modify the installation files just before the copy procedure starts, you can create a file hook.sh in the folder ~/.ml4w-hyprland/
 
 With this hook script you can protect your own customization of files in ~/dotfiles from getting overwritten by an update of new version of the ML4W Dotfiles.
 
 The following information describes as an example how you can protect your customization of the .bashrc and nvim folder in ~/dotfiles.
 
-After installing the ML4W Dotfiles you will find the file hook.tpl in ~/dotfiles-version
+After installing the ML4W Dotfiles you will find the file hook.tpl in ~/.ml4w-hyprland
 
 Rename the file and make it executable:
 
@@ -55,7 +55,7 @@ You can of course add more bash commands to this script if needed.
 
 The following information describes as an example how you can install kitty after the installation with the post.sh script.
 
-After installing the ML4W Dotfiles you will find the file post.tpl in ~/dotfiles-version
+After installing the ML4W Dotfiles you will find the file post.tpl in ~/.ml4w-hyprland
 
 Rename the file and make it executable:
 
@@ -96,6 +96,6 @@ Next time you run the ML4W installer the script will detect the existing post.sh
 
 ## Helper Script
 
-The above used functions are shipped with the ML4W Dotfiles and are stored in ~/dotfiles-versions/library/scripts.sh
+The above used functions are shipped with the ML4W Dotfiles and are stored in ~/.ml4w-hyprland/library/scripts.sh
 
 > This file will be updated with every new version of the Dotfiles and will provide more helper functions in the future.
