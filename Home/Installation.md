@@ -36,6 +36,11 @@ After the installation, you can start the setup with the command
 ```
 ml4w-hyprland-setup
 ```
+You can also combine both commands and confirm all confirmations automatically.
+
+```
+yay -S --noconfirm ml4w-hyprland && ml4w-hyprland-setup
+```
 
 ### Rolling Release (Latest Commits)
 
@@ -48,6 +53,11 @@ After the installation, you can start the setup with the command
 
 ```
 ml4w-hyprland-setup
+```
+You can also combine both commands and confirm all confirmations automatically.
+
+```
+yay -S --noconfirm ml4w-hyprland-git && ml4w-hyprland-setup
 ```
 
 > For Arco Linux users: Please install hyprutils first with `yay -S extra/hyprutils`
