@@ -18,6 +18,12 @@ YouTube Video [https://youtu.be/6B4Kf30CWLg](https://youtu.be/6B4Kf30CWLg)
 
 > For Arco Linux users: Please install hyprutils first with `yay -S extra/hyprutils`
 
+Please make sure that your system is up-to-date
+
+```
+sudo pacman -Syu
+```
+
 ### Main Release
 
 You can install the main release with the latest commits with your preferred AUR helper.
