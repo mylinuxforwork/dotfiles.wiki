@@ -7,8 +7,16 @@ Start the ML4W Welcome App. You will see a notification when an update is availa
 The suggested way to update from a version older than 2.9.6 is the installation as AUR with your preferred AUR Helper.
 
 ```
-# Download the latest version
+# Download the latest version (main release)
 yay -S ml4w-hyprland
+
+# Start the setup
+ml4w-hyprland-setup
+```
+
+```
+# Download the latest version (rolling release)
+yay -S ml4w-hyprland-git
 
 # Start the setup
 ml4w-hyprland-setup
