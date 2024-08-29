@@ -2,26 +2,6 @@ Start the ML4W Welcome App. You will see a notification when an update is availa
 
 > Please note that you can create a backup of your existing configuration with the backup feature of the install script. It's recommended to remove the folder ~/dotfiles only after creating a backup. 
 
-## Update from previous versions
-
-The suggested way to update from a version older than 2.9.6 is the installation as AUR with your preferred AUR Helper.
-
-```
-# Download the latest version (main release)
-yay -S ml4w-hyprland
-
-# Start the setup
-ml4w-hyprland-setup
-```
-
-```
-# Download the latest version (rolling release)
-yay -S ml4w-hyprland-git
-
-# Start the setup
-ml4w-hyprland-setup
-```
-
 ## Update with your AUR Helper
 
 You can use your AUR Helper to update the packages on your system.
@@ -38,6 +18,18 @@ ml4w-hyprland-setup
 The script will ask for an installation folder. Please enter a folder name without spaces. The script will create the folder for you and continue with the installation.
 
 You can also install multiple versions of the ML4W Dotfiles in parallel in different folders. You can switch between the folders with the included activation script (only works with 2.9.5 or higher). 
+
+## Update from previous versions (older than 2.9.6)
+
+The suggested way to update from a version older than 2.9.6 is the installation as AUR with your preferred AUR Helper.
+
+```
+# Download the latest version (main release)
+yay -S ml4w-hyprland
+
+# Start the setup
+ml4w-hyprland-setup
+```
 
 ## Update with GIT
 
