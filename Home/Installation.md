@@ -79,7 +79,7 @@ cd ~/Downloads
 # 2.) Clone the dotfiles repository into the Downloads folder
 git clone --depth=1 https://github.com/mylinuxforwork/dotfiles.git
 
-# 3.) Change into the dotfiles folder
+# 3.) Change into the dotfiles/bin folder
 cd dotfiles/bin
 
 # 4.) Start the installation
