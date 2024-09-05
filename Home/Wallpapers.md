@@ -21,7 +21,7 @@ The hyprpaper engine uses a template stored in dotfiles/.settings/hyprpaper.tpl 
 
 You can activate an automated wallpaper change with the key binding <kbd>SUPER</kbd> + <kbd>ALT</kbd> + <kbd>W</kbd>. The automated wallpaper process can be stopped with the same key binindg.
 
-The delay time in seconds between the wallpaper change (default 60 seconds) can be set in ~/dotfiles/.settings/wallpaper-automation.sh
+The delay time in seconds between the wallpaper change (default 60 seconds) can be set in ~/.config/ml4w/settings/wallpaper-automation.sh
 
 ## Wallpaper Effects
 
