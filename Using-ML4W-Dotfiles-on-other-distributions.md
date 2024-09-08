@@ -15,7 +15,7 @@ cd ~/Downloads
 git clone --depth=1 https://github.com/mylinuxforwork/dotfiles.git
 
 # 3.) Change into the dotfiles folder
-cd dotfiles/share/dotfiles
+cd dotfiles/share/dotfiles/.config
 
 # 4.) Copy the dotfiles to your home directory
 cp -r . ~/.config
