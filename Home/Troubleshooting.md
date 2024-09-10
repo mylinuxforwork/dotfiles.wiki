@@ -11,6 +11,8 @@ Downgrade tzdata to 2024a-2 and reboot will fix the issue.
 
 Using downgrade tool important to click yes to no update otherwise it reverts back to UTC after reboot.
 
+You can find a related issue here https://github.com/mylinuxforwork/dotfiles/issues/230
+
 ## Check that all key packages and commands are available
 
 The ML4W Welcome App includes a system diagnosis feature available in the menu with the three dots.
