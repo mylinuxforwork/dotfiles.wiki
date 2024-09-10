@@ -1,3 +1,16 @@
+## Wrong timezone in waybar
+
+```
+paru -S downgrade
+sudo downgrade tzdata
+```
+
+select 2024a-2
+
+Downgrade tzdata to 2024a-2 and reboot will fix the issue.
+
+Using downgrade tool important to click yes to no update otherwise it reverts back to UTC after reboot.
+
 ## Check that all key packages and commands are available
 
 The ML4W Welcome App includes a system diagnosis feature available in the menu with the three dots.
