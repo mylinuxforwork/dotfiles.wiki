@@ -14,10 +14,14 @@ cd ~/Downloads
 # 2.) Clone the dotfiles repository into the Downloads folder
 git clone --depth=1 https://github.com/mylinuxforwork/dotfiles.git
 
-# 3.) Change into the dotfiles folder
+# 3.) Change your keyboard layout
+cd dotfiles/share/dotfiles/.config/hypr/conf/
+vim keyboard.conf
+
+# 4.) Change into the dotfiles folder
 cd dotfiles/share/dotfiles/.config
 
-# 4.) Copy the dotfiles to your home directory
+# 5.) Copy the dotfiles to your home directory
 cp -r . ~/.config
 
 ```
