@@ -72,6 +72,17 @@ sudo pacman -S xdg-desktop-portal-gtk
 
 And then reboot your system.
 
+## Add noto-fonts-cjk to ml4w-hyprland-git Dependencies for Proper CJK Character Rendering
+
+On Arch Linux, Chinese, Japanese, and Korean (CJK) characters display as unreadable squares or pixelated text in some applications.
+
+Install the noto-fonts-cjk package with:
+
+```
+sudo pacman -S noto-fonts-cjk
+```
+This package provides proper rendering for CJK characters across the system.
+
 ## rofi (application launcher) is not working
 
 If the installation of rofi-wayland fails in the installation/update procedure please try to install it manually:
