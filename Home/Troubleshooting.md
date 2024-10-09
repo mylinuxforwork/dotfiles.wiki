@@ -35,7 +35,7 @@ From 2.9.5 onwards the ML4W Dotfiles will be installed in a new file structure a
 
 The effect that waybar isn't loading usually happens after a fresh installation of the ML4W Dotfiles. The reason is the start of the xdg-desktop-portal-gtk process. It also can happen when you start Hyprland from tty the second time.
 
-If waybar is not loading, the first thing that you should try is to reboot your system and try again
+If waybar is not loading, the first thing that you should try is to reboot your system and try again. 
 
 You can open a terminal with SUPER+Return and enter wlogout.
 
