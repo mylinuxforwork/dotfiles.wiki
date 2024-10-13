@@ -1,13 +1,3 @@
-The default terminal after the installation is alacritty. 
-
-The following steps describe how you can replace alacritty with kitty if needed.
-
-Install kitty with
-
-```
-sudo pacman -S kitty
-```
-
 Open the ML4W Dotfiles Settings App and the tab system.
 
 ![image](https://github.com/user-attachments/assets/a27ea90a-dc57-4953-98cc-01edf920e1f5)
