@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Update](Update)
 - [Uninstall](Uninstall)
+- [Installation options](Installation-options)
 - [Installation in a KVM Virtual Machine](Installation-in-a-KVM-virtual-machine)
 - [Protect your configuration and customize the installation](Protect-your-configuration-and-customize-the-installation)
 - [Activate another ML4W Dotfiles installation](Activate-another-ML4W-Dotfiles-installation)
