@@ -22,6 +22,7 @@
 
 ##### Customization
 - [How to customize the ML4W Dotfiles](How-to-customize-the-ML4W-Dotfiles)
+- [Add a dock with nwg-dock-hyprland](Add-a-dock-with-nwg‐dock‐hyprland)
 - [Customize Waybar](Waybar)
 - [Configuration Variations](Configuration-Variations)
 - [Change the default browser](Change-the-default-browser)
