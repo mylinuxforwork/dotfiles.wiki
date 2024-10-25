@@ -6,7 +6,7 @@ The easiest way is using the shipped ML4W Apps. Just click on the ML4W logo an t
 
 ## ML4W Welcome App
 
-![image](https://github.com/user-attachments/assets/8169d579-82cc-4789-ab51-8b4c6b80923b)
+![image](https://github.com/user-attachments/assets/c7f676f4-aa69-4595-bd0b-9aa6b0e62afa)
 
 The ML4W Welcome App is an easy access point to several fundamental system settings. 
 
