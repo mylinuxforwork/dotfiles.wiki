@@ -36,15 +36,15 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 
 ## Main packages
 
-- Terminal: alacritty
+- Terminal: kitty
 - Editor: nvim
-- Prompt: starship
+- Prompt: oh-my-posh
 - Wallpaper: hyprpaper with waypaper (swww optional)
 - Icons: Font Awesome
 - Launch Menus: Rofi (Wayland)
 - Color theme: pywal
-- Browsers: Chromium
-- Filemanager: Nautilus (Thunar optional)
+- Browsers: Firefox (Chromium and Brave optional)
+- Filemanager: Nautilus (yazi and dolphin optional)
 - Cursor: Bibata Modern Ice
 - Icons: Papirus-Icon-Theme
 - Status Bar: waybar
@@ -54,6 +54,7 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 - Idle Manager: hypridle
 - Screenlock: hyprlock
 - GTK Theme Manager: nwg-look
+- QT6 Theme Manager: qt6ct
 
 ![image](https://github.com/user-attachments/assets/ea40cd8a-4912-4533-8451-853a57baf149)
 
