@@ -6,6 +6,10 @@ Click on Installation Options and change your shell.
 
 ## Customize the .zshrc
 
+If you want to bring in additional configurations to the zsh settings you can create a file .zshrc_custom in your home directory.
+
+For more complex changes try the following possibilities.
+
 The .zshrc is loading the files from folder ~/.config/zshrc in the following order:
 
 * 00-init
@@ -63,6 +67,10 @@ eval "$(oh-my-posh init zsh --config /usr/share/oh-my-posh/themes/agnoster.omp.j
 ```
 
 ## Customize the .bashrc
+
+If you want to bring in additional configurations to the bash settings you can create a file .bashrc_custom in your home directory.
+
+For more complex changes try the following possibilities.
 
 The .bashrc is loading the files from folder ~/.config/bashrc in the following order:
 
