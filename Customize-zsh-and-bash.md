@@ -1,6 +1,8 @@
-You can switch between bash and zsh with the ML4W Welcome App.
+You can switch between zsh and bash with the ML4W Welcome App.
 
-![image](https://github.com/user-attachments/assets/d93e2803-d14e-47af-9ea2-f6b958eaed2d)
+![image](https://github.com/user-attachments/assets/9ba40701-0ff9-40b1-8f61-e5f7cdb750d5)
+
+Click on Installation Options and change your shell.
 
 ## Customize the .zshrc
 
