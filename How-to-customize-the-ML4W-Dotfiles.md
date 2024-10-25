@@ -34,4 +34,4 @@ If you want to extend the Hyprland configuration directly e.g., if you want to a
 
 ## Using the Installation hook.sh
 
-And you can protect files and folders from getting overwritten from an update by using the Installation Hook. https://github.com/mylinuxforwork/dotfiles/wiki/Hook-and-Post-Installation-Scripts
+And you can protect files and folders from getting overwritten from an update by using the Installation Hook or with the file PROTECTED https://github.com/mylinuxforwork/dotfiles/wiki/Protect-your-configuration-and-customize-the-installation
