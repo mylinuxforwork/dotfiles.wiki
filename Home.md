@@ -56,6 +56,6 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 - GTK Theme Manager: nwg-look
 - QT6 Theme Manager: qt6ct
 
-![image](https://github.com/user-attachments/assets/ea40cd8a-4912-4533-8451-853a57baf149)
+![image](https://github.com/user-attachments/assets/40683ade-9c71-4808-90ad-fd32b965b73e)
 
 > PLEASE NOTE: Every Linux distribution and setup can be different. Therefore, I cannot guarantee that the installation will work everywhere. Installation on your own risk.
