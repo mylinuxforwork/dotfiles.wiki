@@ -11,7 +11,6 @@
 - [Using the ML4W Dotfiles on other Distributions](Using-ML4W-Dotfiles-on-other-distributions)
 - [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
 - [Switch SDL Videodriver between Wayland and X11](Switch-SDL-Videodriver-between-Wayland-and-x11)
-- [Configuration of bash and zsh shell](Switch-between-bash-and-zsh)
 
 ##### Usage
 - [Launch Hyprland](Launch-Hyprland)
@@ -27,7 +26,7 @@
 - [Configuration Variations](Configuration-Variations)
 - [Change the default browser](Change-the-default-browser)
 - [Change the default terminal](Change-the-default-terminal)
-- [Customize the .bashrc](Customize-the-.bashrc)
+- [Customize zsh and bash](Customize-zsh-and-bash)
 
 ##### ML4W Apps
 - [ML4W Welcome App](ML4W-Welcome-App)
