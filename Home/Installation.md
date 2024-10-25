@@ -42,6 +42,9 @@ You can also combine both commands and confirm all confirmations automatically.
 yay -S --noconfirm ml4w-hyprland && ml4w-hyprland-setup
 ```
 
+** After running the installation of the ml4w-hyprland package, you have already installed a pure Hyprland system. You can start Hyprland from your Display Manager or with the command Hyprland from your tty. You can continue then the installation of the ML4W Dotfile in Hyprland.
+
+
 ### Rolling Release (Latest Commits)
 
 You can install the rolling release with the latest commits with your preferred AUR helper.
