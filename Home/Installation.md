@@ -89,4 +89,4 @@ cd dotfiles/bin
 ./ml4w-hyprland-setup
 ```
 
-Please note, that not all features will work, when you install the dotfiles from GIT.
+> Please note, that not all features will work, when you install the dotfiles from GIT.
