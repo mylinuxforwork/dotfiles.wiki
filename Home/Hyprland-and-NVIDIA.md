@@ -3,6 +3,11 @@ https://wiki.hyprland.org/Nvidia/
 
 Users have reported that Hyprland with dotfiles could be installed successfully on setups with NVDIA GPUs using the nouveau open source drivers. 
 
+You can also try a ML4W Dotfiles BETA feature to install the NVIDIA proprietary driver (grub bootloader required).
+Install the dotfiles with 
+
+`ml4w-hyprland-setup -m nvidia`
+
 Please select the following variation in the settings script (system/environment):
 
 https://github.com/mylinuxforwork/dotfiles/blob/main/share/dotfiles/.config/hypr/conf/environments/nvidia.conf
