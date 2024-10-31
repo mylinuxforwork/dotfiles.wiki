@@ -53,6 +53,7 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 - Logout: wlogout 
 - Idle Manager: hypridle
 - Screenlock: hyprlock
+- Dock: nwg-dock-hyprland
 - GTK Theme Manager: nwg-look
 - QT6 Theme Manager: qt6ct
 
