@@ -29,6 +29,7 @@
 - [Change the default browser](Change-the-default-browser)
 - [Change the default terminal](Change-the-default-terminal)
 - [Customize zsh and bash](Customize-zsh-and-bash)
+- [Customize SDDM](Customize-sddm)
 
 ##### ML4W Apps
 - [ML4W Welcome App](ML4W-Welcome-App)
