@@ -8,7 +8,7 @@ Install the dotfiles with
 
 `ml4w-hyprland-setup -m nvidia`
 
-Please select the following variation in the settings script (system/environment):
+Please select the following variation in the ML4W Settings app (system/environment):
 
 https://github.com/mylinuxforwork/dotfiles/blob/main/share/dotfiles/.config/hypr/conf/environments/nvidia.conf
 
