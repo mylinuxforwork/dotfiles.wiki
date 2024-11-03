@@ -1,3 +1,11 @@
+## Issues with SDDM Sequoia Theme
+
+If you notice an error with the new Sequoia theme, you can uninstall the theme with
+
+```
+sudo rm -rf /usr/share/sddm/themes/sequoia
+```
+
 ## Wrong timezone in waybar
 
 ```
