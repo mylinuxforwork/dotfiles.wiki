@@ -13,6 +13,9 @@
 - [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
 - [Switch SDL Videodriver between Wayland and X11](Switch-SDL-Videodriver-between-Wayland-and-x11)
 
+##### Troubleshooting
+- [Troubleshooting](Troubleshooting)
+
 ##### Usage
 - [Launch Hyprland](Launch-Hyprland)
 - [Keybindings](Keybindings)
@@ -39,6 +42,3 @@
 
 ##### Qtile
 - [Qtile](Qtile)
-
-##### Troubleshooting
-- [Troubleshooting](Troubleshooting)
