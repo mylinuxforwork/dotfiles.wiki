@@ -4,7 +4,7 @@ When you're using the ML4W Dotfiles 2.9.6.5 or lower and you update to Hyprland 
 
 ![image](https://github.com/user-attachments/assets/528afb49-ea6b-4524-a563-3853ec94c3fc)
 
-You can hide the error message temporarily by typing `hyprctl seterror disable` in your terminal.
+> You can hide the error message temporarily by typing `hyprctl seterror disable` in your terminal.
 
 - To solve the issue, please update to ML4W Dotfiles 2.9.6.6. Don't forget to run `ml4w-hyprland-setup` after updating your packages.
 - If you want to stay keep your ML4W Dotfiles version, you can also replace your existing drop shadow configuration in .config/hypr/conf/decorations/default.conf with
