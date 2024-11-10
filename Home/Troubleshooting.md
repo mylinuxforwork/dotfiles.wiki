@@ -1,3 +1,13 @@
+## Issues after upgrading to Hyprland 0.45.0
+
+When you're using the ML4W Dotfiles 2.9.6.5 or lower and you update to Hyprland 0.45.0 you will see the following error messages on top of your screen:
+
+![image](https://github.com/user-attachments/assets/528afb49-ea6b-4524-a563-3853ec94c3fc)
+
+To solve the issue, please update to ML4W Dotfiles 2.9.6.6.
+You can also replace the content of .config/hypr/conf/decorations/default.conf with
+https://github.com/mylinuxforwork/dotfiles/blob/main/share/dotfiles/.config/hypr/conf/decorations/default.conf
+
 ## Issues with SDDM Sequoia Theme
 
 If you notice an error with the new Sequoia theme, you can uninstall the theme with
