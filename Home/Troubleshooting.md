@@ -8,6 +8,9 @@ To solve the issue, please update to ML4W Dotfiles 2.9.6.6.
 You can also replace the content of .config/hypr/conf/decorations/default.conf with
 https://github.com/mylinuxforwork/dotfiles/blob/main/share/dotfiles/.config/hypr/conf/decorations/default.conf
 
+Hyprland 0.45.0 release information:
+https://github.com/hyprwm/Hyprland/releases/tag/v0.45.0
+
 ## Issues with SDDM Sequoia Theme
 
 If you notice an error with the new Sequoia theme, you can uninstall the theme with
