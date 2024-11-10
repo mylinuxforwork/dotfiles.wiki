@@ -4,8 +4,8 @@ When you're using the ML4W Dotfiles 2.9.6.5 or lower and you update to Hyprland 
 
 ![image](https://github.com/user-attachments/assets/528afb49-ea6b-4524-a563-3853ec94c3fc)
 
-To solve the issue, please update to ML4W Dotfiles 2.9.6.6.
-You can also replace the content of .config/hypr/conf/decorations/default.conf with
+- To solve the issue, please update to ML4W Dotfiles 2.9.6.6. Don't forget to run `ml4w-hyprland-setup` after updating your packages.
+- If you want to stay keep your ML4W Dotfiles version, you can also replace your existing drop shadow configuration in .config/hypr/conf/decorations/default.conf with
 https://github.com/mylinuxforwork/dotfiles/blob/main/share/dotfiles/.config/hypr/conf/decorations/default.conf
 
 Hyprland 0.45.0 release information:
