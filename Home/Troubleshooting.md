@@ -1,3 +1,9 @@
+## Black screen and only mouse pointer after upgrading the dotfiles
+
+The latest version of the ML4W Dotfiles for Hyprland include a completely new wallpaper script. This can result in a black screen with only mouse pointer when you upgrade from a relative old version.
+
+Please Press SUPER + SHIFT + W to set the wallpaper manually. This will solve the issue.
+
 ## Issues after upgrading to Hyprland 0.45.0
 
 When you're using the ML4W Dotfiles 2.9.6.5 or lower and you update to Hyprland 0.45.0 you will see the following error messages on top of your screen:
