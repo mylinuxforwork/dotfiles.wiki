@@ -2,6 +2,7 @@
 
 ##### Installation
 - [Installation](Installation)
+- [Installation 2.9.7](Installation-2.9.7)
 - [Update](Update)
 - [Uninstall](Uninstall)
 - [Installation options](Installation-options)
