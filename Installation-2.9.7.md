@@ -8,11 +8,14 @@ The version 2.9.7 supports Arch and Fedora based distributions.
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-arch.sh)
 ```
+You can also install 2.9.7 with yay -S ml4w-hyprland-git. Please note that the version will be still 2.9.6.7 during the installation. But after executing the ml4w-hyprland-setup you will see 2.9.7.0BETA
 
 ## Fedoro Linux (based)
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-fedora.sh)
 ```
+
+Please select **rolling release** to install 2.9.7.0BETA.
 
 ## Dependencies
 The installation script will try to install all required packages for you. If something is not working in the configuration, please check that the following packages are installed.
@@ -25,7 +28,8 @@ Please note that the installation in a virtual machine can fail do to a bug in H
 - https://github.com/hyprwm/aquamarine/issues/109
 - https://github.com/hyprwm/aquamarine/issues/110
 
-
+# Update
+As an Arch user, please make sure that you uninstall the main release before with yay -R ml4w-hyprland
 
 # Installation Log
 
