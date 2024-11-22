@@ -47,7 +47,9 @@ yay -S --noconfirm ml4w-hyprland && ml4w-hyprland-setup
 
 ### Rolling Release (Latest Commits)
 
-You can install the rolling release with the latest commits with your preferred AUR helper.
+You can install the rolling release with the latest commits with your preferred AUR helper on Arch Linux.
+
+> Please also check the installation instructions for the version 2.9.7 here https://github.com/mylinuxforwork/dotfiles/wiki/Installation-2.9.7
 
 ```
 yay -S ml4w-hyprland-git
