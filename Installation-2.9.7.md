@@ -13,7 +13,7 @@ Please select **rolling release** to install 2.9.7.0BETA.
 
 You can also install 2.9.7 with yay -S ml4w-hyprland-git. Please rebuild all packages to get the latest commit. Please note that the AUR will still show 2.9.6.7 during the installation. But after executing the ml4w-hyprland-setup you will see 2.9.7.0BETA
 
-## Fedoro Linux (based)
+## Fedora Linux (based)
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-fedora.sh)
 ```
