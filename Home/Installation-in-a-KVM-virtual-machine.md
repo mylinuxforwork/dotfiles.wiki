@@ -4,9 +4,7 @@ To improve the mouse support on Hyprland in the VM, open the Hyprland settings w
 
 If you're running the ML4W Dotfiles as a host, you can pass the SUPER key to the VM with <kbd>SUPER</kbd> +  <kbd>P</kbd>
 
-## Use Hyprland in a Virtual Machine
-
-## Troubleshooting
+## Troubleshooting for Hyprland 0.45.2
 
 The current version 0.45.2 isn't working in a Virtual Machine (See https://github.com/hyprwm/aquamarine/issues/109)
 
