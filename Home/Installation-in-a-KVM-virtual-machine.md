@@ -1,8 +1,27 @@
-Qtile X11 works fine in a KVM virtual machine. The Hyprland performance is low but it's enough for testing new features.
-
 In virt-manager please make sure that 3D acceleration is enabled in Video Virtio and the Listen type is set to None in Display Spice.
 
 To improve the mouse support on Hyprland in the VM, open the Hyprland settings with <kbd>SUPER</kbd> + <kbd>CTRL</kbd> + <kbd>S</kbd> and select in Environments the variation kvm.conf
 
 If you're running the ML4W Dotfiles as a host, you can pass the SUPER key to the VM with <kbd>SUPER</kbd> +  <kbd>P</kbd>
 
+## Use Hyprland in a Virtual Machine
+
+## Troubleshooting
+
+The current version 0.45.2 isn't working in a Virtual Machine (See https://github.com/hyprwm/aquamarine/issues/109)
+
+You have to downgrade to an older version 0.45.0.
+
+You can do this with the package downgrade
+
+`yay -S downgrade`
+
+sudo downgrade aquamarine
+
+`Select aquamarine 0.4.5-1`
+
+sudo downgrade hyprland
+
+`Select hyprland 0.45.0-1`
+
+Add both packages to IgnorePkg
