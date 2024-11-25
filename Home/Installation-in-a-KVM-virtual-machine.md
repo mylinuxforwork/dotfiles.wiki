@@ -22,4 +22,8 @@ sudo downgrade hyprland
 
 `Select hyprland 0.45.0-1`
 
-Add both packages to IgnorePkg
+Add both packages to IgnorePkg.
+
+Then start the installation of the Dotfiles with 
+
+`yay -S ml4w-hyprland`
