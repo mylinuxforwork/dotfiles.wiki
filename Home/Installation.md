@@ -15,6 +15,9 @@ You can decide between the following packages:
 YouTube Video [https://youtu.be/6B4Kf30CWLg](https://youtu.be/6B4Kf30CWLg)
 
 ## Arch Linux (based)
+
+Just copy the following command into your terminal and execute:
+
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-arch.sh)
 ```
@@ -24,6 +27,8 @@ Please select **rolling release** to install 2.9.7.0RC1
 You can also install 2.9.7 with `yay -S ml4w-hyprland-git`. Please rebuild all packages to get the latest commit. Please note that the AUR will still show 2.9.6.7 during the installation. But after executing the `ml4w-hyprland-setup` you will see 2.9.7.0RC1
 
 ## Fedora Linux (based)
+
+Just copy the following command into your terminal and execute:
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-fedora.sh)
 ```
