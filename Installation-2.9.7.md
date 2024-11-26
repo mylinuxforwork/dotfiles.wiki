@@ -31,6 +31,8 @@ Please note that the installation in a virtual machine can fail do to a bug in H
 - https://github.com/hyprwm/aquamarine/issues/109
 - https://github.com/hyprwm/aquamarine/issues/110
 
+Find out how to downgrade Hyprland and Aquamarine here: https://github.com/mylinuxforwork/dotfiles/wiki/Installation-in-a-KVM-virtual-machine#troubleshooting-for-hyprland-0452
+
 # Update
 As an Arch user, please make sure that you uninstall the main release before with yay -R ml4w-hyprland
 
