@@ -4,6 +4,8 @@ After the successful installation of the ML4W Dotfiles for Hyprland, you can ins
 
 You can start the options script from the ML4W Welcome App. 
 
+![image](https://github.com/user-attachments/assets/c198a8d3-f692-41a7-a992-a7499da5dee4)
+
 The following options are available:
 - Install the sddm display manager (login screen)
 - Switch between bash and zsh
