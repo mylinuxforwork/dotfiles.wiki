@@ -2,6 +2,13 @@ Start the ML4W Welcome App. You will see a notification when an update is availa
 
 > Please note that you can create a backup of your existing configuration with the backup feature of the install script. It's recommended to remove the folder ~/dotfiles only after creating a backup. 
 
+## Update from the Welcome App
+
+You can start the update directly from the ML4W Welcome App. Select Update/Reinstall your ML4W Dotfiles.
+
+![image](https://github.com/user-attachments/assets/86bb4c17-e440-4510-83f4-57535c237d5b)
+
+
 ## Update with your AUR Helper
 
 You can use your AUR Helper to update the packages on your system.
