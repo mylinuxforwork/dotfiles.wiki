@@ -2,23 +2,23 @@
 
 The version 2.9.7 supports Arch and Fedora based distributions. 
 
-> PLEASE NOTE: The version 2.9.7 is still in BETA. Errors can occur. Please report your issues in https://github.com/mylinuxforwork/dotfiles/issues
+> PLEASE NOTE: The version 2.9.7 is now available as Release Candidate but errors can still occur. Please report your issues in https://github.com/mylinuxforwork/dotfiles/issues
 
 ## Arch Linux (based)
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-arch.sh)
 ```
 
-Please select **rolling release** to install 2.9.7.0BETA.
+Please select **rolling release** to install 2.9.7.0RC1
 
-You can also install 2.9.7 with yay -S ml4w-hyprland-git. Please rebuild all packages to get the latest commit. Please note that the AUR will still show 2.9.6.7 during the installation. But after executing the ml4w-hyprland-setup you will see 2.9.7.0BETA
+You can also install 2.9.7 with yay -S ml4w-hyprland-git. Please rebuild all packages to get the latest commit. Please note that the AUR will still show 2.9.6.7 during the installation. But after executing the ml4w-hyprland-setup you will see 2.9.7.0RC1
 
 ## Fedora Linux (based)
 ```
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-fedora.sh)
 ```
 
-Please select **rolling release** to install 2.9.7.0BETA.
+Please select **rolling release** to install 2.9.7.0RC1
 
 ## Dependencies
 The installation script will try to install all required packages for you. If something is not working in the configuration, please check that the following packages are installed.
