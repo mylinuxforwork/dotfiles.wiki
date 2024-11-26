@@ -14,58 +14,21 @@ You can decide between the following packages:
 
 YouTube Video [https://youtu.be/6B4Kf30CWLg](https://youtu.be/6B4Kf30CWLg)
 
-## Installation
-
-> For Arco Linux users: Please install hyprutils first with `yay -S extra/hyprutils`
-
-Please make sure that your system is up-to-date.
-
+## Arch Linux (based)
 ```
-sudo pacman -Syu
+bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-arch.sh)
 ```
 
-### Main Release
+Please select **rolling release** to install 2.9.7.0RC1
 
-You can install the main release with the latest commits with your preferred AUR helper.
+You can also install 2.9.7 with yay -S ml4w-hyprland-git. Please rebuild all packages to get the latest commit. Please note that the AUR will still show 2.9.6.7 during the installation. But after executing the ml4w-hyprland-setup you will see 2.9.7.0RC1
 
+## Fedora Linux (based)
 ```
-yay -S ml4w-hyprland
-```
-After the installation, you can start the setup with the command
-
-```
-ml4w-hyprland-setup
-```
-You can also combine both commands and confirm all confirmations automatically.
-
-```
-yay -S --noconfirm ml4w-hyprland && ml4w-hyprland-setup
+bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-fedora.sh)
 ```
 
-** After running the installation of the ml4w-hyprland package, you have already installed a pure Hyprland system. You can start Hyprland from your Display Manager or with the command Hyprland from your tty. You can continue then the installation of the ML4W Dotfile in Hyprland.
-
-
-### Rolling Release (Latest Commits)
-
-You can install the rolling release with the latest commits with your preferred AUR helper on Arch Linux.
-
-> Please also check the installation instructions for the version 2.9.7 here https://github.com/mylinuxforwork/dotfiles/wiki/Installation-2.9.7
-
-```
-yay -S ml4w-hyprland-git
-```
-After the installation, you can start the setup with the command
-
-```
-ml4w-hyprland-setup
-```
-You can also combine both commands and confirm all confirmations automatically.
-
-```
-yay -S --noconfirm ml4w-hyprland-git && ml4w-hyprland-setup
-```
-
-> For Arco Linux users: Please install hyprutils first with `yay -S extra/hyprutils`
+Please select **rolling release** to install 2.9.7.0RC1
 
 ### Installation folder
 
