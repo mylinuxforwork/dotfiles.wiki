@@ -1,4 +1,4 @@
-An advanced configuration of Hyprland for Arch Linux based distributions. This package includes an installation script to install and setup the required components.
+An advanced configuration of Hyprland for Arch Linux and Fedora based distributions. This package includes an installation script to install and setup the required components.
 
 ![image](https://github.com/user-attachments/assets/295d35b2-9d1b-4ac8-b5bb-55b7b24f78f9)
 
@@ -19,9 +19,9 @@ https://github.com/mylinuxforwork/dotfiles/blob/main/CHANGELOG.md
 
 ## Supported platforms
 
-The installation should work on all Arch Linux based distributions.
+The installation should work on all Arch Linux and Fedora based distributions.
 
-The ML4W Dotfiles are tested with the following Arch based distributions:
+The ML4W Dotfiles are tested with the following distributions:
 
 - Arch Linux
 - EndeavourOS
@@ -29,6 +29,7 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 - Garuda Linux
 - Arco Linux
 - CachyOS
+- Fedora Workstation 41
 
 > **For Manjaro users:** Hyprland and required packages are under ongoing development. That's why it could be possible that some packages are not immediatly available on Manjaro. But usually, the packages will be published later. Maybe you can install required packages manually.
 
@@ -48,7 +49,7 @@ The ML4W Dotfiles are tested with the following Arch based distributions:
 - Cursor: Bibata Modern Ice
 - Icons: Papirus-Icon-Theme
 - Status Bar: waybar
-- Screenshots: grim & slurp
+- Screenshots: grim & slurp & grimblast
 - Clipboard Manager: cliphist
 - Logout: wlogout 
 - Idle Manager: hypridle
