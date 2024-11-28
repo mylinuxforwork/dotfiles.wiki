@@ -14,13 +14,13 @@ You can do this with the package downgrade
 
 `yay -S downgrade`
 
-sudo downgrade aquamarine
+`sudo downgrade aquamarine`
 
-`Select aquamarine 0.4.5-1`
+Select aquamarine 0.4.5-1
 
-sudo downgrade hyprland
+`sudo downgrade hyprland`
 
-`Select hyprland 0.45.0-1`
+Select hyprland 0.45.0-1
 
 Add both packages to IgnorePkg.
 
