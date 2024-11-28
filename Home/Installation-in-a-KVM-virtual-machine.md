@@ -14,16 +14,10 @@ You can do this with the package downgrade
 
 `yay -S downgrade`
 
-`sudo downgrade aquamarine`
+`sudo downgrade aquamarine` and select **aquamarine 0.4.5-1**
 
-Select aquamarine 0.4.5-1
-
-`sudo downgrade hyprland`
-
-Select hyprland 0.45.0-1
+`sudo downgrade hyprland` and select **hyprland 0.45.0-1**
 
 Add both packages to IgnorePkg.
 
-Then start the installation of the Dotfiles with 
-
-`yay -S ml4w-hyprland`
+Then start the installation of the Dotfiles with `yay -S ml4w-hyprland`
