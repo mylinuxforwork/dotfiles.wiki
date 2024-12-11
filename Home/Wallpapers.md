@@ -40,25 +40,18 @@ magick $used_wallpaper -brightness-contrast -20% $used_wallpaper
 
 ## Wallpaper Cache
 
-Generated versions of a wallpaper will be cached in the folder ~/.cache/ml4w-wallpaper-generated
-
+Generated versions of a wallpaper will be cached in the folder ~/.config/ml4w/cache/wallpaper-generated
 This will speed up the switch between wallpapers if cached files exist. 
-
-> The Wallpaper cache is activated by default. Please note that the generated images will result in used disk space. Please monitor your disk space on smaller hard drives.
 
 You can disable the cache in the ML4W Settings App.
 
 You can clear the cache in the ML4W Settings App or with 
 
 ```
-~/.config/hypr/scripts/wallpaper.sh clearcache
+~/.config/hypr/scripts/wallpaper-cache.sh
 ```
 
-You can regenerate the version of the current wallpaper with
-
-```
-~/.config/hypr/scripts/wallpaper.sh regenerate
-```
+You can regenerate the version of the current wallpaper by switching of the cache in the settings app and select the same wallpaper again.
 
 ## Wallpaper for sddm
 
