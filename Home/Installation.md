@@ -22,6 +22,20 @@ Just copy the following command into your terminal and execute:
 bash <(curl -s https://raw.githubusercontent.com/mylinuxforwork/dotfiles/main/setup-arch.sh)
 ```
 
+You can also install the main release with your preferred AUR helper. 
+
+```
+yay -S ml4w-hyprland
+ml4w-hyprland-setup
+```
+
+You can install the rolling release with
+
+```
+yay -S ml4w-hyprland-git
+ml4w-hyprland-setup
+```
+
 ## Fedora Linux (based)
 
 Just copy the following command into your terminal and execute:
