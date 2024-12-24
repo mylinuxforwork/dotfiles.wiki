@@ -12,7 +12,7 @@ You can decide between the following packages:
 - ML4W Dotfiles Main Release (latest tagged release)
 - ML4W Dotfiles Rolling Release (main branch including the latest commits)
 
-YouTube Video [https://youtu.be/6B4Kf30CWLg](https://youtu.be/6B4Kf30CWLg)
+YouTube Video https://youtu.be/siy2vL94yd0
 
 ## Recommendation
 
