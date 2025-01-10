@@ -1,6 +1,6 @@
 An advanced configuration of Hyprland for Arch Linux and Fedora based distributions. This package includes an installation script to install and setup the required components.
 
-![image](https://github.com/user-attachments/assets/5002e151-b13d-45ef-9357-ea4a7c29347b)
+![image](https://github.com/user-attachments/assets/9cdac159-39fa-4dce-9974-88615c4e217f)
 
 > This Wiki is covering the latest features of the ML4W Dotfiles. Please make sure that the latest version of the ML4W Dotfiles is installed on your system. Follow the installation and update instructions.
 
