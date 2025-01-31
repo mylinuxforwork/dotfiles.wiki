@@ -1,4 +1,4 @@
-![image](https://github.com/user-attachments/assets/5b88cbd7-40f8-41ae-8861-7c599496a90f)
+![image](https://github.com/user-attachments/assets/d6e98b7f-ca47-4314-a49e-6c097e50ce4f)
 
 ## Before you start
 
