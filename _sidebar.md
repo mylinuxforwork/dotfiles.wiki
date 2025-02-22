@@ -9,6 +9,7 @@
 - [Protect your configuration and customize the installation](Protect-your-configuration-and-customize-the-installation)
 - [Automate the installation and update](Automation-of-the-installation-and-update)
 - [Using the ML4W Dotfiles on other Distributions](Using-ML4W-Dotfiles-on-other-distributions)
+- [Monitor Configuration](Monitor-Configuration)
 - [Hyprland and NVIDIA](Hyprland-and-NVIDIA)
 - [Switch SDL Videodriver between Wayland and X11](Switch-SDL-Videodriver-between-Wayland-and-x11)
 
