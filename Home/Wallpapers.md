@@ -58,3 +58,7 @@ You can regenerate the version of the current wallpaper by switching of the cach
 You can set the current used wallpaper as background image for the display manager sddm by using the shown function in the ML4W Welcome App:
 
 ![sddm-wallpaper](uploads/775aa25a814cf9863cb930c1edb673c2/sddm-wallpaper.png)
+
+## The ML4W Wallpaper repository
+
+You can download more wallpapers here: https://github.com/mylinuxforwork/wallpaper/blob/main/README.md
