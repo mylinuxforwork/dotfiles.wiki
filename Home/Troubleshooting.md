@@ -1,9 +1,3 @@
-## Black screen and only mouse pointer after upgrading the dotfiles
-
-The latest version of the ML4W Dotfiles for Hyprland include a completely new wallpaper script. This can result in a black screen with only mouse pointer when you upgrade from a relative old version.
-
-Please Press SUPER + SHIFT + W to set the wallpaper manually. This will solve the issue.
-
 ## Globbing errors on startup
 
 ![image](https://github.com/user-attachments/assets/ac304dd5-26f1-4c15-b8a4-89ce2ffcbef6)
@@ -12,21 +6,6 @@ Open the application launcher and start waypaper.
 
 Select any other wallpaper and reboot your system.
 
-## Issues after upgrading to Hyprland 0.45.0
-
-When you're using the ML4W Dotfiles 2.9.6.5 or lower and you update to Hyprland 0.45.0 you will see the following error messages on top of your screen:
-
-![image](https://github.com/user-attachments/assets/528afb49-ea6b-4524-a563-3853ec94c3fc)
-
-> You can hide the error message temporarily by typing `hyprctl seterror disable` in your terminal.
-
-- To solve the issue, please update to ML4W Dotfiles 2.9.6.6. Don't forget to run `ml4w-hyprland-setup` after updating your packages.
-- If you want to stay keep your ML4W Dotfiles version, you can also replace your existing drop shadow configuration in .config/hypr/conf/decorations/default.conf with
-https://github.com/mylinuxforwork/dotfiles/blob/main/share/dotfiles/.config/hypr/conf/decorations/default.conf
-
-Hyprland 0.45.0 release information:
-https://github.com/hyprwm/Hyprland/releases/tag/v0.45.0
-
 ## Issues with SDDM Sequoia Theme
 
 If you notice an error with the new Sequoia theme, you can uninstall the theme with
@@ -34,22 +13,6 @@ If you notice an error with the new Sequoia theme, you can uninstall the theme w
 ```
 sudo rm -rf /usr/share/sddm/themes/sequoia
 ```
-
-## Wrong timezone in waybar
-
-```
-paru -S downgrade
-sudo downgrade tzdata
-```
-
-select 2024a-2
-
-Downgrade tzdata to 2024a-2 and reboot will fix the issue.
-
-Using downgrade tool important to click yes to no update otherwise it reverts back to UTC after reboot.
-
-You can find a related issue here https://github.com/mylinuxforwork/dotfiles/issues/230
-
 ## Check that all key packages and commands are available
 
 The ML4W Welcome App includes a system diagnosis feature available in the menu with the three dots.
