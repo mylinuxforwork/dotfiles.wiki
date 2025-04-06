@@ -4,6 +4,14 @@ The latest version of the ML4W Dotfiles for Hyprland include a completely new wa
 
 Please Press SUPER + SHIFT + W to set the wallpaper manually. This will solve the issue.
 
+## Globbing errors on startup
+
+![image](https://github.com/user-attachments/assets/ac304dd5-26f1-4c15-b8a4-89ce2ffcbef6)
+
+Open the application launcher and start waypaper. 
+
+Select any other wallpaper and reboot your system.
+
 ## Issues after upgrading to Hyprland 0.45.0
 
 When you're using the ML4W Dotfiles 2.9.6.5 or lower and you update to Hyprland 0.45.0 you will see the following error messages on top of your screen:
