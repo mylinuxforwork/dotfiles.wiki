@@ -2,7 +2,9 @@
 
 ![image](https://github.com/user-attachments/assets/ac304dd5-26f1-4c15-b8a4-89ce2ffcbef6)
 
-Open the application launcher and start waypaper. 
+Please change the wallpaper with SUPER+SHIFT+W.
+
+If this doesn't fix it please open the application launcher and start waypaper. 
 
 Select any other wallpaper and reboot your system.
 
