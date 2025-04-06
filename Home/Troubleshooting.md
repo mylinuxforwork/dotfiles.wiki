@@ -8,6 +8,8 @@ If this doesn't fix it please open the application launcher and start waypaper.
 
 Select any other wallpaper and reboot your system.
 
+The issue should be solved.
+
 ## Issues with SDDM Sequoia Theme
 
 If you notice an error with the new Sequoia theme, you can uninstall the theme with
