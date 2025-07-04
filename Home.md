@@ -1,1 +1,1 @@
-Please open the Documentation (Wiki) of the ML4W Dotfiles Installer here: https://mylinuxforwork.github.io/dotfiles-installer/
+Please open the Documentation (Wiki) of the ML4W Dotfiles for Hyprland here: https://mylinuxforwork.github.io/dotfiles
