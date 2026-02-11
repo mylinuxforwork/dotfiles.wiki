@@ -1,1 +1,1 @@
-You can find the new Documentation (Wiki) here: https://mylinuxforwork.github.io/dotfiles/
+You can find the new Documentation (Wiki) here: https://ml4w.com/os/
