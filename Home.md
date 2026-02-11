@@ -1,1 +1,1 @@
-Please open the Documentation (Wiki) of the ML4W Dotfiles for Hyprland here: https://mylinuxforwork.github.io/dotfiles
+Please open the Documentation (Wiki) of the ML4W Dotfiles for Hyprland here: https://ml4w.com/os
